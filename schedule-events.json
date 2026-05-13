@@ -1,0 +1,3397 @@
+﻿[
+  {
+    "cardColor": "#c2bd2e",
+    "category": "health",
+    "categoryText": "健康アカデミー",
+    "date": "4月2日 他7件",
+    "dates": [
+      {
+        "endDate": "2026-04-02",
+        "endTime": "16:00",
+        "startDate": "2026-04-02",
+        "startTime": "13:00"
+      },
+      {
+        "endDate": "2026-04-09",
+        "endTime": "16:00",
+        "startDate": "2026-04-09",
+        "startTime": "13:00"
+      },
+      {
+        "endDate": "2026-04-23",
+        "endTime": "16:00",
+        "startDate": "2026-04-23",
+        "startTime": "13:00"
+      },
+      {
+        "endDate": "2026-04-30",
+        "endTime": "16:00",
+        "startDate": "2026-04-30",
+        "startTime": "13:00"
+      },
+      {
+        "endDate": "2026-05-07",
+        "endTime": "16:00",
+        "startDate": "2026-05-07",
+        "startTime": "13:00"
+      },
+      {
+        "endDate": "2026-05-14",
+        "endTime": "16:00",
+        "startDate": "2026-05-14",
+        "startTime": "13:00"
+      },
+      {
+        "endDate": "2026-05-21",
+        "endTime": "16:00",
+        "startDate": "2026-05-21",
+        "startTime": "13:00"
+      },
+      {
+        "endDate": "2026-05-28",
+        "endTime": "16:00",
+        "startDate": "2026-05-28",
+        "startTime": "13:00"
+      }
+    ],
+    "endDate": "2026-05-28",
+    "endTime": "16:00",
+    "id": 3,
+    "locations": [
+      "パワーエリア"
+    ],
+    "manager": "木下",
+    "notes": "",
+    "participants": "",
+    "snsAvailableFrom": "",
+    "snsPR": "not-allowed",
+    "startDate": "2026-04-02",
+    "startTime": "13:00",
+    "title": "健康アカデミー（一旦5月まで）"
+  },
+  {
+    "cardColor": "#6b3091",
+    "category": "other",
+    "categoryText": "アローズ",
+    "date": "4月21日 他5件",
+    "dates": [
+      {
+        "endDate": "2026-04-21",
+        "endTime": "11:00",
+        "startDate": "2026-04-21",
+        "startTime": "10:00"
+      },
+      {
+        "endDate": "2026-04-28",
+        "endTime": "11:00",
+        "startDate": "2026-04-28",
+        "startTime": "10:00"
+      },
+      {
+        "endDate": "2026-05-05",
+        "endTime": "11:00",
+        "startDate": "2026-05-05",
+        "startTime": "10:00"
+      },
+      {
+        "endDate": "2026-05-12",
+        "endTime": "11:00",
+        "startDate": "2026-05-12",
+        "startTime": "10:00"
+      },
+      {
+        "endDate": "2026-05-19",
+        "endTime": "11:00",
+        "startDate": "2026-05-19",
+        "startTime": "10:00"
+      },
+      {
+        "endDate": "2026-05-26",
+        "endTime": "11:00",
+        "startDate": "2026-05-26",
+        "startTime": "10:00"
+      }
+    ],
+    "endDate": "2026-05-26",
+    "endTime": "11:00",
+    "id": 4,
+    "locations": [
+      "室内練習場"
+    ],
+    "manager": "山﨑",
+    "notes": "",
+    "participants": "",
+    "snsAvailableFrom": "",
+    "snsPR": "not-allowed",
+    "startDate": "2026-04-21",
+    "startTime": "10:00",
+    "title": "しずわでら体育授業"
+  },
+  {
+    "cardColor": "",
+    "category": "other",
+    "categoryText": "外部",
+    "date": "4月9日 19:00〜21:00",
+    "dates": [
+      {
+        "endDate": "2026-04-09",
+        "endTime": "21:00",
+        "startDate": "2026-04-09",
+        "startTime": "19:00"
+      }
+    ],
+    "endDate": "2026-04-09",
+    "endTime": "21:00",
+    "id": 5,
+    "locations": [
+      "室内練習場",
+      "ベースボールエリア"
+    ],
+    "manager": "",
+    "notes": "",
+    "participants": "",
+    "snsAvailableFrom": "",
+    "snsPR": "not-allowed",
+    "startDate": "2026-04-09",
+    "startTime": "19:00",
+    "title": "TSK様"
+  },
+  {
+    "cardColor": "",
+    "category": "other",
+    "categoryText": "アカデミー",
+    "date": "4月11日 09:30〜16:30",
+    "dates": [
+      {
+        "endDate": "2026-04-11",
+        "endTime": "16:30",
+        "startDate": "2026-04-11",
+        "startTime": "09:30"
+      }
+    ],
+    "endDate": "2026-04-11",
+    "endTime": "16:30",
+    "id": 6,
+    "locations": [
+      "スタジオ"
+    ],
+    "manager": "木村",
+    "notes": "",
+    "participants": "",
+    "snsAvailableFrom": "",
+    "snsPR": "not-allowed",
+    "startDate": "2026-04-11",
+    "startTime": "09:30",
+    "title": "選抜クラスレッスン、GLレッスン"
+  },
+  {
+    "cardColor": "#9830a6",
+    "category": "other",
+    "categoryText": "測定",
+    "date": "4月29日 他2件",
+    "dates": [
+      {
+        "endDate": "2026-04-29",
+        "endTime": "18:00",
+        "startDate": "2026-04-29",
+        "startTime": "09:00"
+      },
+      {
+        "endDate": "2026-05-02",
+        "endTime": "18:00",
+        "startDate": "2026-05-02",
+        "startTime": "09:00"
+      },
+      {
+        "endDate": "2026-05-23",
+        "endTime": "18:00",
+        "startDate": "2026-05-23",
+        "startTime": "09:00"
+      }
+    ],
+    "endDate": "2026-05-23",
+    "endTime": "18:00",
+    "id": 7,
+    "locations": [
+      "室内練習場",
+      "ベースボールエリア",
+      "アローズエリア",
+      "パワーエリア"
+    ],
+    "manager": "大向",
+    "notes": "",
+    "participants": "",
+    "snsAvailableFrom": "",
+    "snsPR": "not-allowed",
+    "startDate": "2026-04-29",
+    "startTime": "09:00",
+    "title": "埼玉叡明高校硬式野球部様(仮予約)"
+  },
+  {
+    "cardColor": "",
+    "category": "other",
+    "categoryText": "その他",
+    "date": "5月3日 09:00〜16:00",
+    "dates": [
+      {
+        "endDate": "2026-05-03",
+        "endTime": "16:00",
+        "startDate": "2026-05-03",
+        "startTime": "09:00"
+      }
+    ],
+    "endDate": "2026-05-03",
+    "endTime": "16:00",
+    "id": 8,
+    "locations": [
+      "室内練習場",
+      "アローズエリア",
+      "パワーエリア"
+    ],
+    "manager": "五十子",
+    "notes": "",
+    "participants": "",
+    "snsAvailableFrom": "",
+    "snsPR": "not-allowed",
+    "startDate": "2026-05-03",
+    "startTime": "09:00",
+    "title": "新宿牛込ベースボールクラブ"
+  },
+  {
+    "cardColor": "",
+    "category": "other",
+    "categoryText": "イベント",
+    "date": "5月9日 09:00〜17:00",
+    "dates": [
+      {
+        "endDate": "2026-05-09",
+        "endTime": "17:00",
+        "startDate": "2026-05-09",
+        "startTime": "09:00"
+      }
+    ],
+    "endDate": "2026-05-09",
+    "endTime": "17:00",
+    "id": 9,
+    "locations": [
+      "室内練習場"
+    ],
+    "manager": "大久保",
+    "notes": "",
+    "participants": "",
+    "snsAvailableFrom": "",
+    "snsPR": "not-allowed",
+    "startDate": "2026-05-09",
+    "startTime": "09:00",
+    "title": "子ども習い事フェスタ"
+  },
+  {
+    "cardColor": "",
+    "category": "other",
+    "categoryText": "イベント",
+    "date": "5月10日 12:00〜17:00",
+    "dates": [
+      {
+        "endDate": "2026-05-10",
+        "endTime": "17:00",
+        "startDate": "2026-05-10",
+        "startTime": "12:00"
+      }
+    ],
+    "endDate": "2026-05-10",
+    "endTime": "17:00",
+    "id": 10,
+    "locations": [
+      "室内練習場"
+    ],
+    "manager": "山口",
+    "notes": "",
+    "participants": "",
+    "snsAvailableFrom": "",
+    "snsPR": "not-allowed",
+    "startDate": "2026-05-10",
+    "startTime": "12:00",
+    "title": "アローズ競技特化イベント"
+  },
+  {
+    "cardColor": "",
+    "category": "other",
+    "categoryText": "大会",
+    "date": "8月26日 他2件",
+    "dates": [
+      {
+        "endDate": "2026-08-26",
+        "endTime": "16:00",
+        "startDate": "2026-08-26",
+        "startTime": "09:00"
+      },
+      {
+        "endDate": "2026-08-27",
+        "endTime": "16:00",
+        "startDate": "2026-08-27",
+        "startTime": "09:00"
+      },
+      {
+        "endDate": "2026-08-28",
+        "endTime": "16:00",
+        "startDate": "2026-08-28",
+        "startTime": "09:00"
+      }
+    ],
+    "endDate": "2026-08-28",
+    "endTime": "16:00",
+    "id": 14,
+    "locations": [
+      "室内練習場",
+      "ベースボールエリア",
+      "アローズエリア",
+      "パワーエリア",
+      "食堂"
+    ],
+    "manager": "木下",
+    "notes": "",
+    "participants": "",
+    "snsAvailableFrom": "",
+    "snsPR": "pending",
+    "startDate": "2026-08-26",
+    "startTime": "09:00",
+    "title": "エイジェックカップ"
+  },
+  {
+    "cardColor": "",
+    "category": "other",
+    "categoryText": "大会",
+    "date": "9月4日 他2件",
+    "dates": [
+      {
+        "endDate": "2026-09-04",
+        "endTime": "17:00",
+        "startDate": "2026-09-04",
+        "startTime": "09:00"
+      },
+      {
+        "endDate": "2026-09-05",
+        "endTime": "21:00",
+        "startDate": "2026-09-05",
+        "startTime": "09:00"
+      },
+      {
+        "endDate": "2026-09-06",
+        "endTime": "21:00",
+        "startDate": "2026-09-06",
+        "startTime": "09:00"
+      }
+    ],
+    "endDate": "2026-09-06",
+    "endTime": "17:00",
+    "id": 15,
+    "locations": [
+      "室内練習場",
+      "ベースボールエリア",
+      "アローズエリア",
+      "パワーエリア",
+      "食堂"
+    ],
+    "manager": "吉井",
+    "notes": "",
+    "participants": "",
+    "snsAvailableFrom": "",
+    "snsPR": "pending",
+    "startDate": "2026-09-04",
+    "startTime": "09:00",
+    "title": "さくらカップ中学の部"
+  },
+  {
+    "cardColor": "",
+    "category": "other",
+    "categoryText": "大会",
+    "date": "10月30日 他1件",
+    "dates": [
+      {
+        "endDate": "2026-10-30",
+        "endTime": "17:00",
+        "startDate": "2026-10-30",
+        "startTime": "09:00"
+      },
+      {
+        "endDate": "2026-10-31",
+        "endTime": "21:00",
+        "startDate": "2026-10-31",
+        "startTime": "09:00"
+      }
+    ],
+    "endDate": "2026-10-31",
+    "endTime": "17:00",
+    "id": 16,
+    "locations": [
+      "室内練習場",
+      "ベースボールエリア",
+      "アローズエリア",
+      "パワーエリア",
+      "食堂"
+    ],
+    "manager": "吉井",
+    "notes": "",
+    "participants": "",
+    "snsAvailableFrom": "",
+    "snsPR": "pending",
+    "startDate": "2026-10-30",
+    "startTime": "09:00",
+    "title": "さくらカップ高校の部"
+  },
+  {
+    "cardColor": "",
+    "category": "other",
+    "categoryText": "大会",
+    "date": "11月1日〜11月3日 09:00〜21:00",
+    "dates": [
+      {
+        "endDate": "2026-11-03",
+        "endTime": "21:00",
+        "startDate": "2026-11-01",
+        "startTime": "09:00"
+      }
+    ],
+    "endDate": "2026-11-03",
+    "endTime": "21:00",
+    "id": 17,
+    "locations": [
+      "室内練習場",
+      "ベースボールエリア",
+      "アローズエリア",
+      "パワーエリア",
+      "食堂"
+    ],
+    "manager": "吉井",
+    "notes": "",
+    "participants": "",
+    "snsAvailableFrom": "",
+    "snsPR": "pending",
+    "startDate": "2026-11-01",
+    "startTime": "09:00",
+    "title": "さくらカップ高校の部"
+  },
+  {
+    "cardColor": "",
+    "category": "other",
+    "categoryText": "ノックイベント",
+    "date": "11月28日 09:00〜17:00",
+    "dates": [
+      {
+        "endDate": "2026-11-28",
+        "endTime": "17:00",
+        "startDate": "2026-11-28",
+        "startTime": "09:00"
+      }
+    ],
+    "endDate": "2026-11-28",
+    "endTime": "17:00",
+    "id": 18,
+    "locations": [
+      "室内練習場",
+      "ベースボールエリア",
+      "食堂"
+    ],
+    "manager": "曽川",
+    "notes": "",
+    "participants": "",
+    "snsAvailableFrom": "",
+    "snsPR": "pending",
+    "startDate": "2026-11-28",
+    "startTime": "09:00",
+    "title": "1万本ノック"
+  },
+  {
+    "cardColor": "",
+    "category": "other",
+    "categoryText": "測定",
+    "date": "5月21日 09:00〜18:00",
+    "dates": [
+      {
+        "endDate": "2026-05-21",
+        "endTime": "18:00",
+        "startDate": "2026-05-21",
+        "startTime": "09:00"
+      }
+    ],
+    "endDate": "2026-05-21",
+    "endTime": "18:00",
+    "id": 19,
+    "locations": [
+      "ベースボールエリア"
+    ],
+    "manager": "五十子",
+    "notes": "",
+    "participants": "10名",
+    "snsAvailableFrom": "",
+    "snsPR": "pending",
+    "startDate": "2026-05-21",
+    "startTime": "09:00",
+    "title": "東大測定（オイシックス）"
+  },
+  {
+    "cardColor": "",
+    "category": "other",
+    "categoryText": "野球教室",
+    "date": "11月15日 10:00〜16:00",
+    "dates": [
+      {
+        "endDate": "2026-11-15",
+        "endTime": "16:00",
+        "startDate": "2026-11-15",
+        "startTime": "10:00"
+      }
+    ],
+    "endDate": "2026-11-15",
+    "endTime": "16:00",
+    "id": 20,
+    "locations": [
+      "室内練習場",
+      "食堂"
+    ],
+    "manager": "五十子",
+    "notes": "",
+    "participants": "100",
+    "snsAvailableFrom": "",
+    "snsPR": "pending",
+    "startDate": "2026-11-15",
+    "startTime": "10:00",
+    "title": "栃木県スポーツ協会　元気塾"
+  },
+  {
+    "cardColor": "",
+    "category": "other",
+    "categoryText": "測定会",
+    "date": "4月14日 他1件",
+    "dates": [
+      {
+        "endDate": "2026-04-14",
+        "endTime": "17:30",
+        "startDate": "2026-04-14",
+        "startTime": "08:00"
+      },
+      {
+        "endDate": "2026-04-15",
+        "endTime": "17:30",
+        "startDate": "2026-04-15",
+        "startTime": "08:00"
+      }
+    ],
+    "endDate": "2026-04-15",
+    "endTime": "17:30",
+    "id": 21,
+    "locations": [
+      "室内練習場",
+      "ベースボールエリア",
+      "アローズエリア",
+      "食堂",
+      "多目的室"
+    ],
+    "manager": "五十子　佐藤正",
+    "notes": "",
+    "participants": "200～250",
+    "snsAvailableFrom": "",
+    "snsPR": "pending",
+    "startDate": "2026-04-14",
+    "startTime": "08:00",
+    "title": "BCL測定"
+  },
+  {
+    "cardColor": "",
+    "category": "other",
+    "categoryText": "パーソナルレッスン",
+    "date": "4月11日 16:00〜17:00",
+    "dates": [
+      {
+        "endDate": "2026-04-11",
+        "endTime": "17:00",
+        "startDate": "2026-04-11",
+        "startTime": "16:00"
+      }
+    ],
+    "endDate": "2026-04-11",
+    "endTime": "17:00",
+    "id": 22,
+    "locations": [
+      "バッティングブースA"
+    ],
+    "manager": "川相",
+    "notes": "",
+    "participants": "1",
+    "snsAvailableFrom": "",
+    "snsPR": "allowed",
+    "startDate": "2026-04-11",
+    "startTime": "16:00",
+    "title": "個人レッスン"
+  },
+  {
+    "cardColor": "",
+    "category": "other",
+    "categoryText": "社内イベント",
+    "date": "4月18日 09:00〜18:00",
+    "dates": [
+      {
+        "endDate": "2026-04-18",
+        "endTime": "18:00",
+        "startDate": "2026-04-18",
+        "startTime": "09:00"
+      }
+    ],
+    "endDate": "2026-04-18",
+    "endTime": "18:00",
+    "id": 25,
+    "locations": [
+      "室内練習場",
+      "ベースボールエリア",
+      "アローズエリア",
+      "バッティングブースA",
+      "バッティングブースB",
+      "打撃エリア",
+      "投手測定エリア",
+      "食堂",
+      "多目的室"
+    ],
+    "manager": "岡　美都希",
+    "notes": "",
+    "participants": "30名",
+    "snsAvailableFrom": "",
+    "snsPR": "allowed",
+    "startDate": "2026-04-18",
+    "startTime": "09:00",
+    "title": "ユース測定会"
+  },
+  {
+    "cardColor": "",
+    "category": "other",
+    "categoryText": "測定",
+    "date": "4月7日 08:15〜12:00",
+    "dates": [
+      {
+        "endDate": "2026-04-07",
+        "endTime": "12:00",
+        "startDate": "2026-04-07",
+        "startTime": "08:15"
+      }
+    ],
+    "endDate": "2026-04-07",
+    "endTime": "12:00",
+    "id": 26,
+    "locations": [
+      "バッティングブースA",
+      "バッティングブースB",
+      "打撃エリア",
+      "投手測定エリア"
+    ],
+    "manager": "大塚璃音",
+    "notes": "",
+    "participants": "18",
+    "snsAvailableFrom": "",
+    "snsPR": "pending",
+    "startDate": "2026-04-07",
+    "startTime": "08:15",
+    "title": "BCL測定　TGB"
+  },
+  {
+    "cardColor": "",
+    "category": "other",
+    "categoryText": "練習",
+    "date": "4月8日 13:00〜17:00",
+    "dates": [
+      {
+        "endDate": "2026-04-08",
+        "endTime": "17:00",
+        "startDate": "2026-04-08",
+        "startTime": "13:00"
+      }
+    ],
+    "endDate": "2026-04-08",
+    "endTime": "17:00",
+    "id": 28,
+    "locations": [
+      "室内練習場",
+      "バッティングブースA",
+      "バッティングブースB"
+    ],
+    "manager": "山村",
+    "notes": "",
+    "participants": "10名",
+    "snsAvailableFrom": "",
+    "snsPR": "not-allowed",
+    "startDate": "2026-04-08",
+    "startTime": "13:00",
+    "title": "AGK男子練習"
+  },
+  {
+    "cardColor": "#ef0606",
+    "category": "other",
+    "categoryText": "社内イベント",
+    "date": "12月6日 他2件",
+    "dates": [
+      {
+        "endDate": "2026-12-06",
+        "endTime": "19:00",
+        "startDate": "2026-12-06",
+        "startTime": "09:00"
+      },
+      {
+        "endDate": "2026-12-12",
+        "endTime": "19:00",
+        "startDate": "2026-12-12",
+        "startTime": "09:00"
+      },
+      {
+        "endDate": "2026-12-13",
+        "endTime": "19:00",
+        "startDate": "2026-12-13",
+        "startTime": "09:00"
+      }
+    ],
+    "endDate": "2026-12-13",
+    "endTime": "19:00",
+    "id": 29,
+    "locations": [
+      "室内練習場",
+      "ベースボールエリア",
+      "アローズエリア",
+      "バッティングブースA",
+      "バッティングブースB",
+      "打撃エリア",
+      "投手測定エリア",
+      "食堂"
+    ],
+    "manager": "岡 美都希",
+    "notes": "",
+    "participants": "定員なし",
+    "snsAvailableFrom": "2026-04-08",
+    "snsPR": "allowed",
+    "startDate": "2026-12-06",
+    "startTime": "09:00",
+    "title": "ユース測定"
+  },
+  {
+    "cardColor": "#996fd8",
+    "category": "other",
+    "categoryText": "社内イベント",
+    "date": "4月9日 11:00〜18:00",
+    "dates": [
+      {
+        "endDate": "2026-04-09",
+        "endTime": "18:00",
+        "startDate": "2026-04-09",
+        "startTime": "11:00"
+      }
+    ],
+    "endDate": "2026-04-09",
+    "endTime": "18:00",
+    "id": 30,
+    "locations": [
+      "アローズエリア"
+    ],
+    "manager": "",
+    "notes": "",
+    "participants": "6",
+    "snsAvailableFrom": "",
+    "snsPR": "not-allowed",
+    "startDate": "2026-04-09",
+    "startTime": "11:00",
+    "title": "入校式"
+  },
+  {
+    "cardColor": "",
+    "category": "other",
+    "categoryText": "社内イベント",
+    "date": "5月16日 09:30〜16:00",
+    "dates": [
+      {
+        "endDate": "2026-05-16",
+        "endTime": "16:00",
+        "startDate": "2026-05-16",
+        "startTime": "09:30"
+      }
+    ],
+    "endDate": "2026-05-16",
+    "endTime": "16:00",
+    "id": 31,
+    "locations": [
+      "スタジオ"
+    ],
+    "manager": "木村 美穂",
+    "notes": "",
+    "participants": "10名",
+    "snsAvailableFrom": "",
+    "snsPR": "not-allowed",
+    "startDate": "2026-05-16",
+    "startTime": "09:30",
+    "title": "GOLD RUSHのレッスン"
+  },
+  {
+    "cardColor": "#0a33ff",
+    "category": "other",
+    "categoryText": "パーソナルレッスン",
+    "date": "4月16日 16:30〜19:00",
+    "dates": [
+      {
+        "endDate": "2026-04-16",
+        "endTime": "19:00",
+        "startDate": "2026-04-16",
+        "startTime": "16:30"
+      }
+    ],
+    "endDate": "2026-04-16",
+    "endTime": "19:00",
+    "id": 33,
+    "locations": [
+      "室内練習場"
+    ],
+    "manager": "野口裕斗",
+    "notes": "",
+    "participants": "1",
+    "snsAvailableFrom": "",
+    "snsPR": "not-allowed",
+    "startDate": "2026-04-16",
+    "startTime": "16:30",
+    "title": "パーソナルレッスン"
+  },
+  {
+    "cardColor": "",
+    "category": "other",
+    "categoryText": "練習",
+    "date": "4月10日 13:00〜17:00",
+    "dates": [
+      {
+        "endDate": "2026-04-10",
+        "endTime": "17:00",
+        "startDate": "2026-04-10",
+        "startTime": "13:00"
+      }
+    ],
+    "endDate": "2026-04-10",
+    "endTime": "17:00",
+    "id": 36,
+    "locations": [
+      "室内練習場",
+      "ベースボールエリア",
+      "バッティングブースA",
+      "バッティングブースB",
+      "打撃エリア",
+      "投手測定エリア"
+    ],
+    "manager": "山村",
+    "notes": "",
+    "participants": "40",
+    "snsAvailableFrom": "",
+    "snsPR": "not-allowed",
+    "startDate": "2026-04-10",
+    "startTime": "13:00",
+    "title": "AGK男子野球部練習"
+  },
+  {
+    "cardColor": "#0703fc",
+    "category": "other",
+    "categoryText": "社内イベント",
+    "date": "5月1日 他17件",
+    "dates": [
+      {
+        "endDate": "2026-05-01",
+        "endTime": "19:00",
+        "startDate": "2026-05-01",
+        "startTime": "10:00"
+      },
+      {
+        "endDate": "2026-05-07",
+        "endTime": "21:00",
+        "startDate": "2026-05-07",
+        "startTime": "10:00"
+      },
+      {
+        "endDate": "2026-05-08",
+        "endTime": "19:00",
+        "startDate": "2026-05-08",
+        "startTime": "10:00"
+      },
+      {
+        "endDate": "2026-05-11",
+        "endTime": "21:00",
+        "startDate": "2026-05-11",
+        "startTime": "10:00"
+      },
+      {
+        "endDate": "2026-05-12",
+        "endTime": "21:00",
+        "startDate": "2026-05-12",
+        "startTime": "10:00"
+      },
+      {
+        "endDate": "2026-05-13",
+        "endTime": "19:00",
+        "startDate": "2026-05-13",
+        "startTime": "10:00"
+      },
+      {
+        "endDate": "2026-05-14",
+        "endTime": "21:00",
+        "startDate": "2026-05-14",
+        "startTime": "10:00"
+      },
+      {
+        "endDate": "2026-05-15",
+        "endTime": "19:00",
+        "startDate": "2026-05-15",
+        "startTime": "10:00"
+      },
+      {
+        "endDate": "2026-05-18",
+        "endTime": "21:00",
+        "startDate": "2026-05-18",
+        "startTime": "10:00"
+      },
+      {
+        "endDate": "2026-05-19",
+        "endTime": "21:00",
+        "startDate": "2026-05-19",
+        "startTime": "10:00"
+      },
+      {
+        "endDate": "2026-05-20",
+        "endTime": "19:00",
+        "startDate": "2026-05-20",
+        "startTime": "10:00"
+      },
+      {
+        "endDate": "2026-05-21",
+        "endTime": "21:00",
+        "startDate": "2026-05-21",
+        "startTime": "10:00"
+      },
+      {
+        "endDate": "2026-05-22",
+        "endTime": "19:00",
+        "startDate": "2026-05-22",
+        "startTime": "10:00"
+      },
+      {
+        "endDate": "2026-05-25",
+        "endTime": "21:00",
+        "startDate": "2026-05-25",
+        "startTime": "10:00"
+      },
+      {
+        "endDate": "2026-05-26",
+        "endTime": "21:00",
+        "startDate": "2026-05-26",
+        "startTime": "10:00"
+      },
+      {
+        "endDate": "2026-05-27",
+        "endTime": "19:00",
+        "startDate": "2026-05-27",
+        "startTime": "10:00"
+      },
+      {
+        "endDate": "2026-05-28",
+        "endTime": "21:00",
+        "startDate": "2026-05-28",
+        "startTime": "10:00"
+      },
+      {
+        "endDate": "2026-05-29",
+        "endTime": "19:00",
+        "startDate": "2026-05-29",
+        "startTime": "10:00"
+      }
+    ],
+    "endDate": "2026-05-29",
+    "endTime": "19:00",
+    "id": 37,
+    "locations": [
+      "バッティングブースA",
+      "打撃エリア"
+    ],
+    "manager": "大塚璃音",
+    "notes": "",
+    "participants": "",
+    "snsAvailableFrom": "",
+    "snsPR": "pending",
+    "startDate": "2026-05-01",
+    "startTime": "10:00",
+    "title": "打撃測定"
+  },
+  {
+    "cardColor": "",
+    "category": "other",
+    "categoryText": "社内イベント",
+    "date": "4月13日 09:00〜12:00",
+    "dates": [
+      {
+        "endDate": "2026-04-13",
+        "endTime": "12:00",
+        "startDate": "2026-04-13",
+        "startTime": "09:00"
+      }
+    ],
+    "endDate": "2026-04-13",
+    "endTime": "12:00",
+    "id": 40,
+    "locations": [
+      "室内練習場"
+    ],
+    "manager": "大塚　克己",
+    "notes": "",
+    "participants": "10",
+    "snsAvailableFrom": "",
+    "snsPR": "pending",
+    "startDate": "2026-04-13",
+    "startTime": "09:00",
+    "title": "エイジェック高等学院"
+  },
+  {
+    "cardColor": "",
+    "category": "other",
+    "categoryText": "社内イベント",
+    "date": "4月16日 09:00〜12:00",
+    "dates": [
+      {
+        "endDate": "2026-04-16",
+        "endTime": "12:00",
+        "startDate": "2026-04-16",
+        "startTime": "09:00"
+      }
+    ],
+    "endDate": "2026-04-16",
+    "endTime": "12:00",
+    "id": 41,
+    "locations": [
+      "室内練習場"
+    ],
+    "manager": "大塚　克己",
+    "notes": "",
+    "participants": "10",
+    "snsAvailableFrom": "",
+    "snsPR": "pending",
+    "startDate": "2026-04-16",
+    "startTime": "09:00",
+    "title": "エイジェック高等学院"
+  },
+  {
+    "cardColor": "#2207ed",
+    "category": "other",
+    "categoryText": "社内イベント",
+    "date": "4月22日 09:00〜12:00",
+    "dates": [
+      {
+        "endDate": "2026-04-22",
+        "endTime": "12:00",
+        "startDate": "2026-04-22",
+        "startTime": "09:00"
+      }
+    ],
+    "endDate": "2026-04-22",
+    "endTime": "12:00",
+    "id": 42,
+    "locations": [
+      "バッティングブースA",
+      "バッティングブースB"
+    ],
+    "manager": "大塚　克己",
+    "notes": "",
+    "participants": "10",
+    "snsAvailableFrom": "",
+    "snsPR": "pending",
+    "startDate": "2026-04-22",
+    "startTime": "09:00",
+    "title": "エイジェック高等学院"
+  },
+  {
+    "cardColor": "",
+    "category": "other",
+    "categoryText": "社内イベント",
+    "date": "4月23日 09:00〜12:00",
+    "dates": [
+      {
+        "endDate": "2026-04-23",
+        "endTime": "12:00",
+        "startDate": "2026-04-23",
+        "startTime": "09:00"
+      }
+    ],
+    "endDate": "2026-04-23",
+    "endTime": "12:00",
+    "id": 43,
+    "locations": [
+      "バッティングブースA",
+      "バッティングブースB"
+    ],
+    "manager": "大塚　克己",
+    "notes": "",
+    "participants": "10",
+    "snsAvailableFrom": "",
+    "snsPR": "pending",
+    "startDate": "2026-04-23",
+    "startTime": "09:00",
+    "title": "エイジェック高等学院"
+  },
+  {
+    "cardColor": "",
+    "category": "other",
+    "categoryText": "社内イベント",
+    "date": "4月24日 09:00〜12:00",
+    "dates": [
+      {
+        "endDate": "2026-04-24",
+        "endTime": "12:00",
+        "startDate": "2026-04-24",
+        "startTime": "09:00"
+      }
+    ],
+    "endDate": "2026-04-24",
+    "endTime": "12:00",
+    "id": 44,
+    "locations": [
+      "バッティングブースA",
+      "バッティングブースB"
+    ],
+    "manager": "大塚　克己",
+    "notes": "",
+    "participants": "10",
+    "snsAvailableFrom": "",
+    "snsPR": "pending",
+    "startDate": "2026-04-24",
+    "startTime": "09:00",
+    "title": "エイジェック高等学院"
+  },
+  {
+    "cardColor": "",
+    "category": "other",
+    "categoryText": "社内イベント",
+    "date": "4月27日 09:00〜12:00",
+    "dates": [
+      {
+        "endDate": "2026-04-27",
+        "endTime": "12:00",
+        "startDate": "2026-04-27",
+        "startTime": "09:00"
+      }
+    ],
+    "endDate": "2026-04-27",
+    "endTime": "12:00",
+    "id": 45,
+    "locations": [
+      "室内練習場"
+    ],
+    "manager": "大塚　克己",
+    "notes": "",
+    "participants": "10",
+    "snsAvailableFrom": "",
+    "snsPR": "pending",
+    "startDate": "2026-04-27",
+    "startTime": "09:00",
+    "title": "エイジェック高等学院"
+  },
+  {
+    "cardColor": "",
+    "category": "other",
+    "categoryText": "社内イベント",
+    "date": "4月28日 13:00〜16:00",
+    "dates": [
+      {
+        "endDate": "2026-04-28",
+        "endTime": "16:00",
+        "startDate": "2026-04-28",
+        "startTime": "13:00"
+      }
+    ],
+    "endDate": "2026-04-28",
+    "endTime": "16:00",
+    "id": 46,
+    "locations": [
+      "室内練習場"
+    ],
+    "manager": "大塚　克己",
+    "notes": "",
+    "participants": "10",
+    "snsAvailableFrom": "",
+    "snsPR": "pending",
+    "startDate": "2026-04-28",
+    "startTime": "13:00",
+    "title": "エイジェック高等学院"
+  },
+  {
+    "cardColor": "",
+    "category": "other",
+    "categoryText": "社内イベント",
+    "date": "4月30日 09:00〜12:00",
+    "dates": [
+      {
+        "endDate": "2026-04-30",
+        "endTime": "12:00",
+        "startDate": "2026-04-30",
+        "startTime": "09:00"
+      }
+    ],
+    "endDate": "2026-04-30",
+    "endTime": "12:00",
+    "id": 47,
+    "locations": [
+      "室内練習場"
+    ],
+    "manager": "大塚　克己",
+    "notes": "",
+    "participants": "10",
+    "snsAvailableFrom": "",
+    "snsPR": "not-allowed",
+    "startDate": "2026-04-30",
+    "startTime": "09:00",
+    "title": "エイジェック高等学院"
+  },
+  {
+    "cardColor": "",
+    "category": "other",
+    "categoryText": "社内イベント",
+    "date": "5月1日 09:00〜12:00",
+    "dates": [
+      {
+        "endDate": "2026-05-01",
+        "endTime": "12:00",
+        "startDate": "2026-05-01",
+        "startTime": "09:00"
+      }
+    ],
+    "endDate": "2026-05-01",
+    "endTime": "12:00",
+    "id": 48,
+    "locations": [
+      "室内練習場"
+    ],
+    "manager": "大塚　克己",
+    "notes": "",
+    "participants": "10",
+    "snsAvailableFrom": "",
+    "snsPR": "pending",
+    "startDate": "2026-05-01",
+    "startTime": "09:00",
+    "title": "エイジェック高等学院"
+  },
+  {
+    "cardColor": "",
+    "category": "other",
+    "categoryText": "社内イベント",
+    "date": "5月7日 09:00〜12:00",
+    "dates": [
+      {
+        "endDate": "2026-05-07",
+        "endTime": "12:00",
+        "startDate": "2026-05-07",
+        "startTime": "09:00"
+      }
+    ],
+    "endDate": "2026-05-07",
+    "endTime": "12:00",
+    "id": 49,
+    "locations": [
+      "室内練習場"
+    ],
+    "manager": "大塚　克己",
+    "notes": "",
+    "participants": "10",
+    "snsAvailableFrom": "",
+    "snsPR": "pending",
+    "startDate": "2026-05-07",
+    "startTime": "09:00",
+    "title": "エイジェック高等学院"
+  },
+  {
+    "cardColor": "",
+    "category": "other",
+    "categoryText": "社内イベント",
+    "date": "5月8日 09:00〜12:00",
+    "dates": [
+      {
+        "endDate": "2026-05-08",
+        "endTime": "12:00",
+        "startDate": "2026-05-08",
+        "startTime": "09:00"
+      }
+    ],
+    "endDate": "2026-05-08",
+    "endTime": "12:00",
+    "id": 50,
+    "locations": [
+      "室内練習場"
+    ],
+    "manager": "大塚　克己",
+    "notes": "",
+    "participants": "10",
+    "snsAvailableFrom": "",
+    "snsPR": "pending",
+    "startDate": "2026-05-08",
+    "startTime": "09:00",
+    "title": "エイジェック高等学院"
+  },
+  {
+    "cardColor": "",
+    "category": "other",
+    "categoryText": "社内イベント",
+    "date": "5月11日 09:00〜12:00",
+    "dates": [
+      {
+        "endDate": "2026-05-11",
+        "endTime": "12:00",
+        "startDate": "2026-05-11",
+        "startTime": "09:00"
+      }
+    ],
+    "endDate": "2026-05-11",
+    "endTime": "12:00",
+    "id": 51,
+    "locations": [
+      "室内練習場"
+    ],
+    "manager": "大塚　克己",
+    "notes": "",
+    "participants": "10",
+    "snsAvailableFrom": "",
+    "snsPR": "pending",
+    "startDate": "2026-05-11",
+    "startTime": "09:00",
+    "title": "エイジェック高等学院"
+  },
+  {
+    "cardColor": "",
+    "category": "other",
+    "categoryText": "社内イベント",
+    "date": "5月13日 09:00〜12:00",
+    "dates": [
+      {
+        "endDate": "2026-05-13",
+        "endTime": "12:00",
+        "startDate": "2026-05-13",
+        "startTime": "09:00"
+      }
+    ],
+    "endDate": "2026-05-13",
+    "endTime": "12:00",
+    "id": 52,
+    "locations": [
+      "室内練習場"
+    ],
+    "manager": "大塚　克己",
+    "notes": "",
+    "participants": "10",
+    "snsAvailableFrom": "",
+    "snsPR": "pending",
+    "startDate": "2026-05-13",
+    "startTime": "09:00",
+    "title": "エイジェック高等学院"
+  },
+  {
+    "cardColor": "",
+    "category": "other",
+    "categoryText": "社内イベント",
+    "date": "5月12日 13:00〜16:00",
+    "dates": [
+      {
+        "endDate": "2026-05-12",
+        "endTime": "16:00",
+        "startDate": "2026-05-12",
+        "startTime": "13:00"
+      }
+    ],
+    "endDate": "2026-05-12",
+    "endTime": "16:00",
+    "id": 53,
+    "locations": [
+      "室内練習場"
+    ],
+    "manager": "大塚　克己",
+    "notes": "",
+    "participants": "10",
+    "snsAvailableFrom": "",
+    "snsPR": "not-allowed",
+    "startDate": "2026-05-12",
+    "startTime": "13:00",
+    "title": "エイジェック高等学院"
+  },
+  {
+    "cardColor": "",
+    "category": "other",
+    "categoryText": "社内イベント",
+    "date": "5月14日 09:00〜12:00",
+    "dates": [
+      {
+        "endDate": "2026-05-14",
+        "endTime": "12:00",
+        "startDate": "2026-05-14",
+        "startTime": "09:00"
+      }
+    ],
+    "endDate": "2026-05-14",
+    "endTime": "12:00",
+    "id": 54,
+    "locations": [
+      "室内練習場"
+    ],
+    "manager": "大塚　克己",
+    "notes": "",
+    "participants": "10",
+    "snsAvailableFrom": "",
+    "snsPR": "pending",
+    "startDate": "2026-05-14",
+    "startTime": "09:00",
+    "title": "エイジェック高等学院"
+  },
+  {
+    "cardColor": "",
+    "category": "other",
+    "categoryText": "社内イベント",
+    "date": "5月15日 09:00〜12:00",
+    "dates": [
+      {
+        "endDate": "2026-05-15",
+        "endTime": "12:00",
+        "startDate": "2026-05-15",
+        "startTime": "09:00"
+      }
+    ],
+    "endDate": "2026-05-15",
+    "endTime": "12:00",
+    "id": 55,
+    "locations": [
+      "室内練習場"
+    ],
+    "manager": "大塚　克己",
+    "notes": "",
+    "participants": "10",
+    "snsAvailableFrom": "",
+    "snsPR": "pending",
+    "startDate": "2026-05-15",
+    "startTime": "09:00",
+    "title": "エイジェック高等学院"
+  },
+  {
+    "cardColor": "",
+    "category": "other",
+    "categoryText": "社内イベント",
+    "date": "5月18日 09:00〜12:00",
+    "dates": [
+      {
+        "endDate": "2026-05-18",
+        "endTime": "12:00",
+        "startDate": "2026-05-18",
+        "startTime": "09:00"
+      }
+    ],
+    "endDate": "2026-05-18",
+    "endTime": "12:00",
+    "id": 56,
+    "locations": [
+      "室内練習場"
+    ],
+    "manager": "大塚　克己",
+    "notes": "",
+    "participants": "10",
+    "snsAvailableFrom": "",
+    "snsPR": "pending",
+    "startDate": "2026-05-18",
+    "startTime": "09:00",
+    "title": "エイジェック高等学院"
+  },
+  {
+    "cardColor": "",
+    "category": "other",
+    "categoryText": "社内イベント",
+    "date": "5月19日 13:00〜16:00",
+    "dates": [
+      {
+        "endDate": "2026-05-19",
+        "endTime": "16:00",
+        "startDate": "2026-05-19",
+        "startTime": "13:00"
+      }
+    ],
+    "endDate": "2026-05-19",
+    "endTime": "16:00",
+    "id": 57,
+    "locations": [
+      "室内練習場"
+    ],
+    "manager": "大塚　克己",
+    "notes": "",
+    "participants": "10",
+    "snsAvailableFrom": "",
+    "snsPR": "pending",
+    "startDate": "2026-05-19",
+    "startTime": "13:00",
+    "title": "エイジェック高等学院"
+  },
+  {
+    "cardColor": "",
+    "category": "other",
+    "categoryText": "社内イベント",
+    "date": "5月20日 09:00〜12:00",
+    "dates": [
+      {
+        "endDate": "2026-05-20",
+        "endTime": "12:00",
+        "startDate": "2026-05-20",
+        "startTime": "09:00"
+      }
+    ],
+    "endDate": "2026-05-20",
+    "endTime": "12:00",
+    "id": 58,
+    "locations": [
+      "室内練習場"
+    ],
+    "manager": "大塚　克己",
+    "notes": "",
+    "participants": "10",
+    "snsAvailableFrom": "",
+    "snsPR": "pending",
+    "startDate": "2026-05-20",
+    "startTime": "09:00",
+    "title": "エイジェック高等学院"
+  },
+  {
+    "cardColor": "",
+    "category": "other",
+    "categoryText": "社内イベント",
+    "date": "5月21日 09:00〜12:00",
+    "dates": [
+      {
+        "endDate": "2026-05-21",
+        "endTime": "12:00",
+        "startDate": "2026-05-21",
+        "startTime": "09:00"
+      }
+    ],
+    "endDate": "2026-05-21",
+    "endTime": "12:00",
+    "id": 59,
+    "locations": [
+      "室内練習場"
+    ],
+    "manager": "大塚　克己",
+    "notes": "",
+    "participants": "10",
+    "snsAvailableFrom": "",
+    "snsPR": "pending",
+    "startDate": "2026-05-21",
+    "startTime": "09:00",
+    "title": "エイジェック高等学院"
+  },
+  {
+    "cardColor": "",
+    "category": "other",
+    "categoryText": "社内イベント",
+    "date": "5月22日 09:00〜12:00",
+    "dates": [
+      {
+        "endDate": "2026-05-22",
+        "endTime": "12:00",
+        "startDate": "2026-05-22",
+        "startTime": "09:00"
+      }
+    ],
+    "endDate": "2026-05-22",
+    "endTime": "12:00",
+    "id": 60,
+    "locations": [
+      "室内練習場"
+    ],
+    "manager": "大塚　克己",
+    "notes": "",
+    "participants": "10",
+    "snsAvailableFrom": "",
+    "snsPR": "pending",
+    "startDate": "2026-05-22",
+    "startTime": "09:00",
+    "title": "エイジェック高等学院"
+  },
+  {
+    "cardColor": "",
+    "category": "other",
+    "categoryText": "社内イベント",
+    "date": "5月25日 09:00〜12:00",
+    "dates": [
+      {
+        "endDate": "2026-05-25",
+        "endTime": "12:00",
+        "startDate": "2026-05-25",
+        "startTime": "09:00"
+      }
+    ],
+    "endDate": "2026-05-25",
+    "endTime": "12:00",
+    "id": 61,
+    "locations": [
+      "室内練習場"
+    ],
+    "manager": "大塚　克己",
+    "notes": "",
+    "participants": "10",
+    "snsAvailableFrom": "",
+    "snsPR": "pending",
+    "startDate": "2026-05-25",
+    "startTime": "09:00",
+    "title": "エイジェック高等学院"
+  },
+  {
+    "cardColor": "",
+    "category": "other",
+    "categoryText": "社内イベント",
+    "date": "5月26日 13:00〜16:00",
+    "dates": [
+      {
+        "endDate": "2026-05-26",
+        "endTime": "16:00",
+        "startDate": "2026-05-26",
+        "startTime": "13:00"
+      }
+    ],
+    "endDate": "2026-05-26",
+    "endTime": "16:00",
+    "id": 62,
+    "locations": [
+      "室内練習場"
+    ],
+    "manager": "大塚　克己",
+    "notes": "",
+    "participants": "10",
+    "snsAvailableFrom": "",
+    "snsPR": "pending",
+    "startDate": "2026-05-26",
+    "startTime": "13:00",
+    "title": "エイジェック高等学院"
+  },
+  {
+    "cardColor": "",
+    "category": "other",
+    "categoryText": "社内イベント",
+    "date": "5月27日 09:00〜12:00",
+    "dates": [
+      {
+        "endDate": "2026-05-27",
+        "endTime": "12:00",
+        "startDate": "2026-05-27",
+        "startTime": "09:00"
+      }
+    ],
+    "endDate": "2026-05-27",
+    "endTime": "12:00",
+    "id": 63,
+    "locations": [
+      "室内練習場"
+    ],
+    "manager": "大塚　克己",
+    "notes": "",
+    "participants": "10",
+    "snsAvailableFrom": "",
+    "snsPR": "pending",
+    "startDate": "2026-05-27",
+    "startTime": "09:00",
+    "title": "エイジェック高等学院"
+  },
+  {
+    "cardColor": "",
+    "category": "other",
+    "categoryText": "社内イベント",
+    "date": "5月28日 09:00〜12:00",
+    "dates": [
+      {
+        "endDate": "2026-05-28",
+        "endTime": "12:00",
+        "startDate": "2026-05-28",
+        "startTime": "09:00"
+      }
+    ],
+    "endDate": "2026-05-28",
+    "endTime": "12:00",
+    "id": 64,
+    "locations": [
+      "室内練習場"
+    ],
+    "manager": "大塚　克己",
+    "notes": "",
+    "participants": "10",
+    "snsAvailableFrom": "",
+    "snsPR": "pending",
+    "startDate": "2026-05-28",
+    "startTime": "09:00",
+    "title": "エイジェック高等学院"
+  },
+  {
+    "cardColor": "",
+    "category": "other",
+    "categoryText": "社内イベント",
+    "date": "5月29日 09:00〜12:00",
+    "dates": [
+      {
+        "endDate": "2026-05-29",
+        "endTime": "12:00",
+        "startDate": "2026-05-29",
+        "startTime": "09:00"
+      }
+    ],
+    "endDate": "2026-05-29",
+    "endTime": "12:00",
+    "id": 65,
+    "locations": [
+      "室内練習場"
+    ],
+    "manager": "大塚　克己",
+    "notes": "",
+    "participants": "10",
+    "snsAvailableFrom": "",
+    "snsPR": "pending",
+    "startDate": "2026-05-29",
+    "startTime": "09:00",
+    "title": "エイジェック高等学院"
+  },
+  {
+    "cardColor": "#07f702",
+    "category": "other",
+    "categoryText": "社内イベント",
+    "date": "5月1日 他15件",
+    "dates": [
+      {
+        "endDate": "2026-05-01",
+        "endTime": "18:00",
+        "startDate": "2026-05-01",
+        "startTime": "10:00"
+      },
+      {
+        "endDate": "2026-05-06",
+        "endTime": "18:00",
+        "startDate": "2026-05-06",
+        "startTime": "10:00"
+      },
+      {
+        "endDate": "2026-05-07",
+        "endTime": "18:00",
+        "startDate": "2026-05-07",
+        "startTime": "10:00"
+      },
+      {
+        "endDate": "2026-05-08",
+        "endTime": "18:00",
+        "startDate": "2026-05-08",
+        "startTime": "10:00"
+      },
+      {
+        "endDate": "2026-05-11",
+        "endTime": "18:00",
+        "startDate": "2026-05-11",
+        "startTime": "10:00"
+      },
+      {
+        "endDate": "2026-05-12",
+        "endTime": "18:00",
+        "startDate": "2026-05-12",
+        "startTime": "10:00"
+      },
+      {
+        "endDate": "2026-05-14",
+        "endTime": "18:00",
+        "startDate": "2026-05-14",
+        "startTime": "10:00"
+      },
+      {
+        "endDate": "2026-05-15",
+        "endTime": "18:00",
+        "startDate": "2026-05-15",
+        "startTime": "10:00"
+      },
+      {
+        "endDate": "2026-05-18",
+        "endTime": "18:00",
+        "startDate": "2026-05-18",
+        "startTime": "10:00"
+      },
+      {
+        "endDate": "2026-05-19",
+        "endTime": "18:00",
+        "startDate": "2026-05-19",
+        "startTime": "10:00"
+      },
+      {
+        "endDate": "2026-05-21",
+        "endTime": "18:00",
+        "startDate": "2026-05-21",
+        "startTime": "10:00"
+      },
+      {
+        "endDate": "2026-05-22",
+        "endTime": "18:00",
+        "startDate": "2026-05-22",
+        "startTime": "10:00"
+      },
+      {
+        "endDate": "2026-05-25",
+        "endTime": "18:00",
+        "startDate": "2026-05-25",
+        "startTime": "10:00"
+      },
+      {
+        "endDate": "2026-05-26",
+        "endTime": "18:00",
+        "startDate": "2026-05-26",
+        "startTime": "10:00"
+      },
+      {
+        "endDate": "2026-05-28",
+        "endTime": "18:00",
+        "startDate": "2026-05-28",
+        "startTime": "10:00"
+      },
+      {
+        "endDate": "2026-05-29",
+        "endTime": "18:00",
+        "startDate": "2026-05-29",
+        "startTime": "10:00"
+      }
+    ],
+    "endDate": "2026-05-29",
+    "endTime": "18:00",
+    "id": 66,
+    "locations": [
+      "投手測定エリア"
+    ],
+    "manager": "林　明良",
+    "notes": "",
+    "participants": "1",
+    "snsAvailableFrom": "",
+    "snsPR": "not-allowed",
+    "startDate": "2026-05-01",
+    "startTime": "10:00",
+    "title": "投球測定"
+  },
+  {
+    "cardColor": "#f53dd3",
+    "category": "other",
+    "categoryText": "社内イベント",
+    "date": "11月7日 07:00〜19:00",
+    "dates": [
+      {
+        "endDate": "2026-11-07",
+        "endTime": "19:00",
+        "startDate": "2026-11-07",
+        "startTime": "07:00"
+      }
+    ],
+    "endDate": "2026-11-07",
+    "endTime": "19:00",
+    "id": 67,
+    "locations": [
+      "室内練習場",
+      "アローズエリア",
+      "バッティングブースA",
+      "バッティングブースB",
+      "打撃エリア",
+      "投手測定エリア",
+      "食堂"
+    ],
+    "manager": "中阪　麻優花",
+    "notes": "詳細が決まり次第共有させていただきます。",
+    "participants": "40",
+    "snsAvailableFrom": "",
+    "snsPR": "pending",
+    "startDate": "2026-11-07",
+    "startTime": "07:00",
+    "title": "さくらカップ小学の部"
+  },
+  {
+    "cardColor": "#fb0404",
+    "category": "other",
+    "categoryText": "社内イベント",
+    "date": "4月12日 09:00〜17:00",
+    "dates": [
+      {
+        "endDate": "2026-04-12",
+        "endTime": "17:00",
+        "startDate": "2026-04-12",
+        "startTime": "09:00"
+      }
+    ],
+    "endDate": "2026-04-12",
+    "endTime": "17:00",
+    "id": 68,
+    "locations": [
+      "室内練習場",
+      "バッティングブースA",
+      "バッティングブースB",
+      "打撃エリア",
+      "投手測定エリア"
+    ],
+    "manager": "山村 航大",
+    "notes": "",
+    "participants": "40",
+    "snsAvailableFrom": "",
+    "snsPR": "not-allowed",
+    "startDate": "2026-04-12",
+    "startTime": "09:00",
+    "title": "エイジェック男子硬式野球部"
+  },
+  {
+    "cardColor": "",
+    "category": "other",
+    "categoryText": "社内イベント",
+    "date": "4月20日 13:00〜16:00",
+    "dates": [
+      {
+        "endDate": "2026-04-20",
+        "endTime": "16:00",
+        "startDate": "2026-04-20",
+        "startTime": "13:00"
+      }
+    ],
+    "endDate": "2026-04-20",
+    "endTime": "16:00",
+    "id": 69,
+    "locations": [
+      "室内練習場"
+    ],
+    "manager": "大塚　克己",
+    "notes": "",
+    "participants": "10",
+    "snsAvailableFrom": "",
+    "snsPR": "pending",
+    "startDate": "2026-04-20",
+    "startTime": "13:00",
+    "title": "エイジェック高等学院"
+  },
+  {
+    "cardColor": "",
+    "category": "other",
+    "categoryText": "社内イベント",
+    "date": "4月16日 09:00〜13:00",
+    "dates": [
+      {
+        "endDate": "2026-04-16",
+        "endTime": "13:00",
+        "startDate": "2026-04-16",
+        "startTime": "09:00"
+      }
+    ],
+    "endDate": "2026-04-16",
+    "endTime": "13:00",
+    "id": 70,
+    "locations": [
+      "バッティングブースA",
+      "バッティングブースB",
+      "打撃エリア",
+      "投手測定エリア"
+    ],
+    "manager": "山村 航大",
+    "notes": "",
+    "participants": "40",
+    "snsAvailableFrom": "",
+    "snsPR": "not-allowed",
+    "startDate": "2026-04-16",
+    "startTime": "09:00",
+    "title": "エイジェック男子硬式野球部"
+  },
+  {
+    "cardColor": "",
+    "category": "other",
+    "categoryText": "社内イベント",
+    "date": "4月17日 13:00〜16:00",
+    "dates": [
+      {
+        "endDate": "2026-04-17",
+        "endTime": "16:00",
+        "startDate": "2026-04-17",
+        "startTime": "13:00"
+      }
+    ],
+    "endDate": "2026-04-17",
+    "endTime": "16:00",
+    "id": 71,
+    "locations": [
+      "バッティングブースA",
+      "バッティングブースB",
+      "打撃エリア",
+      "投手測定エリア"
+    ],
+    "manager": "山村 航大",
+    "notes": "",
+    "participants": "40",
+    "snsAvailableFrom": "",
+    "snsPR": "not-allowed",
+    "startDate": "2026-04-17",
+    "startTime": "13:00",
+    "title": "エイジェック男子硬式野球部"
+  },
+  {
+    "cardColor": "",
+    "category": "other",
+    "categoryText": "社内イベント",
+    "date": "4月19日 他1件",
+    "dates": [
+      {
+        "endDate": "2026-04-19",
+        "endTime": "13:00",
+        "startDate": "2026-04-19",
+        "startTime": "09:00"
+      },
+      {
+        "endDate": "2026-04-20",
+        "endTime": "13:00",
+        "startDate": "2026-04-20",
+        "startTime": "09:00"
+      }
+    ],
+    "endDate": "2026-04-20",
+    "endTime": "13:00",
+    "id": 72,
+    "locations": [
+      "室内練習場",
+      "バッティングブースA",
+      "バッティングブースB",
+      "打撃エリア",
+      "投手測定エリア"
+    ],
+    "manager": "山村 航大",
+    "notes": "",
+    "participants": "40",
+    "snsAvailableFrom": "",
+    "snsPR": "not-allowed",
+    "startDate": "2026-04-19",
+    "startTime": "09:00",
+    "title": "エイジェック男子硬式野球部"
+  },
+  {
+    "cardColor": "",
+    "category": "other",
+    "categoryText": "社内イベント",
+    "date": "4月17日 09:00〜12:00",
+    "dates": [
+      {
+        "endDate": "2026-04-17",
+        "endTime": "12:00",
+        "startDate": "2026-04-17",
+        "startTime": "09:00"
+      }
+    ],
+    "endDate": "2026-04-17",
+    "endTime": "12:00",
+    "id": 73,
+    "locations": [
+      "室内練習場"
+    ],
+    "manager": "大塚　克己",
+    "notes": "",
+    "participants": "10",
+    "snsAvailableFrom": "",
+    "snsPR": "pending",
+    "startDate": "2026-04-17",
+    "startTime": "09:00",
+    "title": "エイジェック高等学院"
+  },
+  {
+    "cardColor": "#04fb21",
+    "category": "other",
+    "categoryText": "社内イベント",
+    "date": "8月9日〜8月14日 09:00〜19:00",
+    "dates": [
+      {
+        "endDate": "2026-08-14",
+        "endTime": "19:00",
+        "startDate": "2026-08-09",
+        "startTime": "09:00"
+      }
+    ],
+    "endDate": "2026-08-14",
+    "endTime": "19:00",
+    "id": 74,
+    "locations": [
+      "室内練習場",
+      "ベースボールエリア",
+      "バッティングブースA",
+      "バッティングブースB",
+      "打撃エリア",
+      "投手測定エリア",
+      "食堂"
+    ],
+    "manager": "松橋朝也",
+    "notes": "",
+    "participants": "20名",
+    "snsAvailableFrom": "",
+    "snsPR": "pending",
+    "startDate": "2026-08-09",
+    "startTime": "09:00",
+    "title": "地球環境高校合宿（仮）"
+  },
+  {
+    "cardColor": "",
+    "category": "other",
+    "categoryText": "社内イベント",
+    "date": "4月13日 13:00〜16:00",
+    "dates": [
+      {
+        "endDate": "2026-04-13",
+        "endTime": "16:00",
+        "startDate": "2026-04-13",
+        "startTime": "13:00"
+      }
+    ],
+    "endDate": "2026-04-13",
+    "endTime": "16:00",
+    "id": 75,
+    "locations": [
+      "パワーエリア"
+    ],
+    "manager": "大塚　克己",
+    "notes": "",
+    "participants": "10",
+    "snsAvailableFrom": "",
+    "snsPR": "pending",
+    "startDate": "2026-04-13",
+    "startTime": "13:00",
+    "title": "エイジェック高等学院"
+  },
+  {
+    "cardColor": "#cdddb1",
+    "category": "other",
+    "categoryText": "イベント",
+    "date": "6月20日 09:00〜18:00",
+    "dates": [
+      {
+        "endDate": "2026-06-20",
+        "endTime": "18:00",
+        "startDate": "2026-06-20",
+        "startTime": "09:00"
+      }
+    ],
+    "endDate": "2026-06-20",
+    "endTime": "18:00",
+    "id": 76,
+    "locations": [
+      "室内練習場",
+      "ベースボールエリア",
+      "アローズエリア",
+      "スタジオ",
+      "バッティングブースA",
+      "バッティングブースB",
+      "打撃エリア",
+      "投手測定エリア",
+      "食堂"
+    ],
+    "manager": "大塚",
+    "notes": "",
+    "participants": "200",
+    "snsAvailableFrom": "",
+    "snsPR": "pending",
+    "startDate": "2026-06-20",
+    "startTime": "09:00",
+    "title": "メリーランド祭"
+  },
+  {
+    "cardColor": "",
+    "category": "other",
+    "categoryText": "個人レッスン",
+    "date": "4月27日 17:00〜18:00",
+    "dates": [
+      {
+        "endDate": "2026-04-27",
+        "endTime": "18:00",
+        "startDate": "2026-04-27",
+        "startTime": "17:00"
+      }
+    ],
+    "endDate": "2026-04-27",
+    "endTime": "18:00",
+    "id": 77,
+    "locations": [
+      "バッティングブースB"
+    ],
+    "manager": "曽川",
+    "notes": "",
+    "participants": "１",
+    "snsAvailableFrom": "",
+    "snsPR": "pending",
+    "startDate": "2026-04-27",
+    "startTime": "17:00",
+    "title": "パーソナルアカデミー"
+  },
+  {
+    "cardColor": "",
+    "category": "other",
+    "categoryText": "測定",
+    "date": "4月15日 18:00〜20:00",
+    "dates": [
+      {
+        "endDate": "2026-04-15",
+        "endTime": "20:00",
+        "startDate": "2026-04-15",
+        "startTime": "18:00"
+      }
+    ],
+    "endDate": "2026-04-15",
+    "endTime": "20:00",
+    "id": 78,
+    "locations": [
+      "投手測定エリア"
+    ],
+    "manager": "佐藤正紘",
+    "notes": "",
+    "participants": "3",
+    "snsAvailableFrom": "",
+    "snsPR": "not-allowed",
+    "startDate": "2026-04-15",
+    "startTime": "18:00",
+    "title": "TGB選手練習"
+  },
+  {
+    "cardColor": "",
+    "category": "other",
+    "categoryText": "測定",
+    "date": "5月2日 他12件",
+    "dates": [
+      {
+        "endDate": "2026-05-02",
+        "endTime": "22:00",
+        "startDate": "2026-05-02",
+        "startTime": "18:00"
+      },
+      {
+        "endDate": "2026-05-03",
+        "endTime": "22:00",
+        "startDate": "2026-05-03",
+        "startTime": "18:00"
+      },
+      {
+        "endDate": "2026-05-04",
+        "endTime": "22:00",
+        "startDate": "2026-05-04",
+        "startTime": "18:00"
+      },
+      {
+        "endDate": "2026-05-05",
+        "endTime": "22:00",
+        "startDate": "2026-05-05",
+        "startTime": "18:00"
+      },
+      {
+        "endDate": "2026-05-06",
+        "endTime": "22:00",
+        "startDate": "2026-05-06",
+        "startTime": "18:00"
+      },
+      {
+        "endDate": "2026-05-09",
+        "endTime": "22:00",
+        "startDate": "2026-05-09",
+        "startTime": "18:00"
+      },
+      {
+        "endDate": "2026-05-10",
+        "endTime": "22:00",
+        "startDate": "2026-05-10",
+        "startTime": "18:00"
+      },
+      {
+        "endDate": "2026-05-16",
+        "endTime": "22:00",
+        "startDate": "2026-05-16",
+        "startTime": "18:00"
+      },
+      {
+        "endDate": "2026-05-17",
+        "endTime": "22:00",
+        "startDate": "2026-05-17",
+        "startTime": "18:00"
+      },
+      {
+        "endDate": "2026-05-23",
+        "endTime": "22:00",
+        "startDate": "2026-05-23",
+        "startTime": "18:00"
+      },
+      {
+        "endDate": "2026-05-24",
+        "endTime": "22:00",
+        "startDate": "2026-05-24",
+        "startTime": "18:00"
+      },
+      {
+        "endDate": "2026-05-30",
+        "endTime": "22:00",
+        "startDate": "2026-05-30",
+        "startTime": "18:00"
+      },
+      {
+        "endDate": "2026-05-31",
+        "endTime": "22:00",
+        "startDate": "2026-05-31",
+        "startTime": "18:00"
+      }
+    ],
+    "endDate": "2026-05-31",
+    "endTime": "22:00",
+    "id": 79,
+    "locations": [
+      "打撃エリア"
+    ],
+    "manager": "大塚璃音",
+    "notes": "",
+    "participants": "1",
+    "snsAvailableFrom": "",
+    "snsPR": "not-allowed",
+    "startDate": "2026-05-02",
+    "startTime": "18:00",
+    "title": "打撃測定"
+  },
+  {
+    "cardColor": "",
+    "category": "other",
+    "categoryText": "女子野球練習",
+    "date": "4月25日 09:00〜15:00",
+    "dates": [
+      {
+        "endDate": "2026-04-25",
+        "endTime": "15:00",
+        "startDate": "2026-04-25",
+        "startTime": "09:00"
+      }
+    ],
+    "endDate": "2026-04-25",
+    "endTime": "15:00",
+    "id": 80,
+    "locations": [
+      "室内練習場",
+      "ベースボールエリア",
+      "バッティングブースA",
+      "バッティングブースB",
+      "打撃エリア"
+    ],
+    "manager": "辻野",
+    "notes": "",
+    "participants": "30",
+    "snsAvailableFrom": "",
+    "snsPR": "pending",
+    "startDate": "2026-04-25",
+    "startTime": "09:00",
+    "title": "AGK女子野球部練習"
+  },
+  {
+    "cardColor": "#c3a7ec",
+    "category": "other",
+    "categoryText": "イベント",
+    "date": "4月23日 他1件",
+    "dates": [
+      {
+        "endDate": "2026-04-23",
+        "endTime": "12:00",
+        "startDate": "2026-04-23",
+        "startTime": "10:00"
+      },
+      {
+        "endDate": "2026-04-30",
+        "endTime": "12:00",
+        "startDate": "2026-04-30",
+        "startTime": "10:00"
+      }
+    ],
+    "endDate": "2026-04-30",
+    "endTime": "12:00",
+    "id": 81,
+    "locations": [
+      "パワーエリア"
+    ],
+    "manager": "木下",
+    "notes": "",
+    "participants": "15",
+    "snsAvailableFrom": "",
+    "snsPR": "pending",
+    "startDate": "2026-04-23",
+    "startTime": "10:00",
+    "title": "健康フィットネス"
+  },
+  {
+    "cardColor": "",
+    "category": "other",
+    "categoryText": "練習",
+    "date": "5月14日 他29件",
+    "dates": [
+      {
+        "endDate": "2026-05-14",
+        "endTime": "20:15",
+        "startDate": "2026-05-14",
+        "startTime": "18:30"
+      },
+      {
+        "endDate": "2026-05-21",
+        "endTime": "20:15",
+        "startDate": "2026-05-21",
+        "startTime": "18:30"
+      },
+      {
+        "endDate": "2026-05-28",
+        "endTime": "20:15",
+        "startDate": "2026-05-28",
+        "startTime": "18:30"
+      },
+      {
+        "endDate": "2026-06-04",
+        "endTime": "20:15",
+        "startDate": "2026-06-04",
+        "startTime": "18:30"
+      },
+      {
+        "endDate": "2026-06-11",
+        "endTime": "20:15",
+        "startDate": "2026-06-11",
+        "startTime": "18:30"
+      },
+      {
+        "endDate": "2026-06-18",
+        "endTime": "20:15",
+        "startDate": "2026-06-18",
+        "startTime": "18:30"
+      },
+      {
+        "endDate": "2026-06-25",
+        "endTime": "20:15",
+        "startDate": "2026-06-25",
+        "startTime": "18:30"
+      },
+      {
+        "endDate": "2026-07-02",
+        "endTime": "20:15",
+        "startDate": "2026-07-02",
+        "startTime": "18:30"
+      },
+      {
+        "endDate": "2026-07-09",
+        "endTime": "20:15",
+        "startDate": "2026-07-09",
+        "startTime": "18:30"
+      },
+      {
+        "endDate": "2026-07-16",
+        "endTime": "20:15",
+        "startDate": "2026-07-16",
+        "startTime": "18:30"
+      },
+      {
+        "endDate": "2026-07-30",
+        "endTime": "20:15",
+        "startDate": "2026-07-30",
+        "startTime": "18:30"
+      },
+      {
+        "endDate": "2026-08-06",
+        "endTime": "20:15",
+        "startDate": "2026-08-06",
+        "startTime": "18:30"
+      },
+      {
+        "endDate": "2026-08-20",
+        "endTime": "20:15",
+        "startDate": "2026-08-20",
+        "startTime": "18:30"
+      },
+      {
+        "endDate": "2026-08-27",
+        "endTime": "20:15",
+        "startDate": "2026-08-27",
+        "startTime": "18:30"
+      },
+      {
+        "endDate": "2026-09-03",
+        "endTime": "20:15",
+        "startDate": "2026-09-03",
+        "startTime": "18:30"
+      },
+      {
+        "endDate": "2026-09-10",
+        "endTime": "20:15",
+        "startDate": "2026-09-10",
+        "startTime": "18:30"
+      },
+      {
+        "endDate": "2026-09-17",
+        "endTime": "20:15",
+        "startDate": "2026-09-17",
+        "startTime": "18:30"
+      },
+      {
+        "endDate": "2026-10-01",
+        "endTime": "20:15",
+        "startDate": "2026-10-01",
+        "startTime": "18:30"
+      },
+      {
+        "endDate": "2026-10-08",
+        "endTime": "20:15",
+        "startDate": "2026-10-08",
+        "startTime": "18:30"
+      },
+      {
+        "endDate": "2026-10-15",
+        "endTime": "20:15",
+        "startDate": "2026-10-15",
+        "startTime": "18:30"
+      },
+      {
+        "endDate": "2026-10-22",
+        "endTime": "20:15",
+        "startDate": "2026-10-22",
+        "startTime": "18:30"
+      },
+      {
+        "endDate": "2026-10-29",
+        "endTime": "20:15",
+        "startDate": "2026-10-29",
+        "startTime": "18:30"
+      },
+      {
+        "endDate": "2026-11-05",
+        "endTime": "20:15",
+        "startDate": "2026-11-05",
+        "startTime": "18:30"
+      },
+      {
+        "endDate": "2026-11-12",
+        "endTime": "20:15",
+        "startDate": "2026-11-12",
+        "startTime": "18:30"
+      },
+      {
+        "endDate": "2026-11-19",
+        "endTime": "20:15",
+        "startDate": "2026-11-19",
+        "startTime": "18:30"
+      },
+      {
+        "endDate": "2026-11-26",
+        "endTime": "20:15",
+        "startDate": "2026-11-26",
+        "startTime": "18:30"
+      },
+      {
+        "endDate": "2026-12-03",
+        "endTime": "20:15",
+        "startDate": "2026-12-03",
+        "startTime": "18:30"
+      },
+      {
+        "endDate": "2026-12-10",
+        "endTime": "20:15",
+        "startDate": "2026-12-10",
+        "startTime": "18:30"
+      },
+      {
+        "endDate": "2026-12-17",
+        "endTime": "20:15",
+        "startDate": "2026-12-17",
+        "startTime": "18:30"
+      },
+      {
+        "endDate": "2026-12-24",
+        "endTime": "20:15",
+        "startDate": "2026-12-24",
+        "startTime": "18:30"
+      }
+    ],
+    "endDate": "2026-12-24",
+    "endTime": "20:15",
+    "id": 82,
+    "locations": [
+      "室内練習場",
+      "バッティングブースB",
+      "パワーエリア"
+    ],
+    "manager": "岡",
+    "notes": "",
+    "participants": "",
+    "snsAvailableFrom": "",
+    "snsPR": "allowed",
+    "startDate": "2026-05-14",
+    "startTime": "18:30",
+    "title": "エイジェックユース平日練習"
+  },
+  {
+    "cardColor": "",
+    "category": "other",
+    "categoryText": "イベント",
+    "date": "6月2日 他8件",
+    "dates": [
+      {
+        "endDate": "2026-06-02",
+        "endTime": "11:00",
+        "startDate": "2026-06-02",
+        "startTime": "10:00"
+      },
+      {
+        "endDate": "2026-06-09",
+        "endTime": "11:00",
+        "startDate": "2026-06-09",
+        "startTime": "10:00"
+      },
+      {
+        "endDate": "2026-06-16",
+        "endTime": "11:00",
+        "startDate": "2026-06-16",
+        "startTime": "10:00"
+      },
+      {
+        "endDate": "2026-06-23",
+        "endTime": "11:00",
+        "startDate": "2026-06-23",
+        "startTime": "10:00"
+      },
+      {
+        "endDate": "2026-06-30",
+        "endTime": "11:00",
+        "startDate": "2026-06-30",
+        "startTime": "10:00"
+      },
+      {
+        "endDate": "2026-07-07",
+        "endTime": "11:00",
+        "startDate": "2026-07-07",
+        "startTime": "10:00"
+      },
+      {
+        "endDate": "2026-07-14",
+        "endTime": "11:00",
+        "startDate": "2026-07-14",
+        "startTime": "10:00"
+      },
+      {
+        "endDate": "2026-07-21",
+        "endTime": "11:00",
+        "startDate": "2026-07-21",
+        "startTime": "10:00"
+      },
+      {
+        "endDate": "2026-07-28",
+        "endTime": "11:00",
+        "startDate": "2026-07-28",
+        "startTime": "10:00"
+      }
+    ],
+    "endDate": "2026-07-28",
+    "endTime": "11:00",
+    "id": 83,
+    "locations": [
+      "室内練習場"
+    ],
+    "manager": "山﨑",
+    "notes": "",
+    "participants": "",
+    "snsAvailableFrom": "",
+    "snsPR": "not-allowed",
+    "startDate": "2026-06-02",
+    "startTime": "10:00",
+    "title": "しずわでら体育授業"
+  },
+  {
+    "cardColor": "",
+    "category": "health",
+    "categoryText": "健康アカデミー",
+    "date": "6月4日 他10件",
+    "dates": [
+      {
+        "endDate": "2026-06-04",
+        "endTime": "16:00",
+        "startDate": "2026-06-04",
+        "startTime": "14:00"
+      },
+      {
+        "endDate": "2026-06-11",
+        "endTime": "16:00",
+        "startDate": "2026-06-11",
+        "startTime": "14:00"
+      },
+      {
+        "endDate": "2026-06-18",
+        "endTime": "16:00",
+        "startDate": "2026-06-18",
+        "startTime": "14:00"
+      },
+      {
+        "endDate": "2026-06-25",
+        "endTime": "16:00",
+        "startDate": "2026-06-25",
+        "startTime": "14:00"
+      },
+      {
+        "endDate": "2026-07-02",
+        "endTime": "16:00",
+        "startDate": "2026-07-02",
+        "startTime": "14:00"
+      },
+      {
+        "endDate": "2026-07-09",
+        "endTime": "16:00",
+        "startDate": "2026-07-09",
+        "startTime": "14:00"
+      },
+      {
+        "endDate": "2026-07-16",
+        "endTime": "16:00",
+        "startDate": "2026-07-16",
+        "startTime": "14:00"
+      },
+      {
+        "endDate": "2026-07-23",
+        "endTime": "16:00",
+        "startDate": "2026-07-23",
+        "startTime": "14:00"
+      },
+      {
+        "endDate": "2026-07-30",
+        "endTime": "16:00",
+        "startDate": "2026-07-30",
+        "startTime": "14:00"
+      },
+      {
+        "endDate": "2026-08-06",
+        "endTime": "16:00",
+        "startDate": "2026-08-06",
+        "startTime": "14:00"
+      },
+      {
+        "endDate": "2026-08-20",
+        "endTime": "16:00",
+        "startDate": "2026-08-20",
+        "startTime": "14:00"
+      }
+    ],
+    "endDate": "2026-08-20",
+    "endTime": "16:00",
+    "id": 84,
+    "locations": [
+      "パワーエリア"
+    ],
+    "manager": "木下",
+    "notes": "",
+    "participants": "",
+    "snsAvailableFrom": "",
+    "snsPR": "pending",
+    "startDate": "2026-06-04",
+    "startTime": "14:00",
+    "title": "健康アカデミー"
+  },
+  {
+    "cardColor": "",
+    "category": "other",
+    "categoryText": "社内イベント",
+    "date": "4月17日 12:15〜14:15",
+    "dates": [
+      {
+        "endDate": "2026-04-17",
+        "endTime": "14:15",
+        "startDate": "2026-04-17",
+        "startTime": "12:15"
+      }
+    ],
+    "endDate": "2026-04-17",
+    "endTime": "14:15",
+    "id": 86,
+    "locations": [
+      "パワーエリア"
+    ],
+    "manager": "大塚　克己",
+    "notes": "",
+    "participants": "10",
+    "snsAvailableFrom": "",
+    "snsPR": "pending",
+    "startDate": "2026-04-17",
+    "startTime": "12:15",
+    "title": "エイジェック高等学院"
+  },
+  {
+    "cardColor": "#976363",
+    "category": "other",
+    "categoryText": "TGB練習",
+    "date": "4月22日 09:00〜13:00",
+    "dates": [
+      {
+        "endDate": "2026-04-22",
+        "endTime": "13:00",
+        "startDate": "2026-04-22",
+        "startTime": "09:00"
+      }
+    ],
+    "endDate": "2026-04-22",
+    "endTime": "13:00",
+    "id": 88,
+    "locations": [
+      "打撃エリア"
+    ],
+    "manager": "神宮隆太",
+    "notes": "",
+    "participants": "定員なし",
+    "snsAvailableFrom": "",
+    "snsPR": "pending",
+    "startDate": "2026-04-22",
+    "startTime": "09:00",
+    "title": "TGB練習"
+  },
+  {
+    "cardColor": "",
+    "category": "other",
+    "categoryText": "エイジェック高等学院練習",
+    "date": "4月20日 12:00〜15:00",
+    "dates": [
+      {
+        "endDate": "2026-04-20",
+        "endTime": "15:00",
+        "startDate": "2026-04-20",
+        "startTime": "12:00"
+      }
+    ],
+    "endDate": "2026-04-20",
+    "endTime": "15:00",
+    "id": 89,
+    "locations": [
+      "パワーエリア"
+    ],
+    "manager": "大塚",
+    "notes": "",
+    "participants": "",
+    "snsAvailableFrom": "",
+    "snsPR": "pending",
+    "startDate": "2026-04-20",
+    "startTime": "12:00",
+    "title": "AGK高等学院練習"
+  },
+  {
+    "cardColor": "",
+    "category": "other",
+    "categoryText": "イベント",
+    "date": "4月23日 19:00〜21:00",
+    "dates": [
+      {
+        "endDate": "2026-04-23",
+        "endTime": "21:00",
+        "startDate": "2026-04-23",
+        "startTime": "19:00"
+      }
+    ],
+    "endDate": "2026-04-23",
+    "endTime": "21:00",
+    "id": 90,
+    "locations": [
+      "室内練習場",
+      "バッティングブースA",
+      "バッティングブースB"
+    ],
+    "manager": "鶴田",
+    "notes": "",
+    "participants": "",
+    "snsAvailableFrom": "",
+    "snsPR": "pending",
+    "startDate": "2026-04-23",
+    "startTime": "19:00",
+    "title": "TSK練習"
+  },
+  {
+    "cardColor": "",
+    "category": "other",
+    "categoryText": "練習",
+    "date": "4月20日 他4件",
+    "dates": [
+      {
+        "endDate": "2026-04-20",
+        "endTime": "17:00",
+        "startDate": "2026-04-20",
+        "startTime": "16:00"
+      },
+      {
+        "endDate": "2026-04-27",
+        "endTime": "14:00",
+        "startDate": "2026-04-27",
+        "startTime": "13:00"
+      },
+      {
+        "endDate": "2026-05-11",
+        "endTime": "14:00",
+        "startDate": "2026-05-11",
+        "startTime": "13:00"
+      },
+      {
+        "endDate": "2026-05-18",
+        "endTime": "14:00",
+        "startDate": "2026-05-18",
+        "startTime": "13:00"
+      },
+      {
+        "endDate": "2026-05-25",
+        "endTime": "14:00",
+        "startDate": "2026-05-25",
+        "startTime": "13:00"
+      }
+    ],
+    "endDate": "2026-05-25",
+    "endTime": "17:00",
+    "id": 91,
+    "locations": [
+      "パワーエリア"
+    ],
+    "manager": "大塚",
+    "notes": "",
+    "participants": "6名",
+    "snsAvailableFrom": "",
+    "snsPR": "pending",
+    "startDate": "2026-04-20",
+    "startTime": "16:00",
+    "title": "エイジェック高等学院生徒練習"
+  },
+  {
+    "cardColor": "",
+    "category": "other",
+    "categoryText": "練習",
+    "date": "4月23日 他1件",
+    "dates": [
+      {
+        "endDate": "2026-04-23",
+        "endTime": "17:00",
+        "startDate": "2026-04-23",
+        "startTime": "09:00"
+      },
+      {
+        "endDate": "2026-04-24",
+        "endTime": "17:00",
+        "startDate": "2026-04-24",
+        "startTime": "09:00"
+      }
+    ],
+    "endDate": "2026-04-24",
+    "endTime": "17:00",
+    "id": 92,
+    "locations": [
+      "打撃エリア",
+      "投手測定エリア"
+    ],
+    "manager": "山村",
+    "notes": "",
+    "participants": "40",
+    "snsAvailableFrom": "",
+    "snsPR": "not-allowed",
+    "startDate": "2026-04-23",
+    "startTime": "09:00",
+    "title": "男子野球部練習"
+  },
+  {
+    "cardColor": "",
+    "category": "other",
+    "categoryText": "練習",
+    "date": "4月23日 12:00〜17:00",
+    "dates": [
+      {
+        "endDate": "2026-04-23",
+        "endTime": "17:00",
+        "startDate": "2026-04-23",
+        "startTime": "12:00"
+      }
+    ],
+    "endDate": "2026-04-23",
+    "endTime": "17:00",
+    "id": 93,
+    "locations": [
+      "バッティングブースA",
+      "バッティングブースB"
+    ],
+    "manager": "山村",
+    "notes": "",
+    "participants": "40",
+    "snsAvailableFrom": "",
+    "snsPR": "not-allowed",
+    "startDate": "2026-04-23",
+    "startTime": "12:00",
+    "title": "男子野球部練習"
+  },
+  {
+    "cardColor": "",
+    "category": "other",
+    "categoryText": "練習",
+    "date": "4月24日 12:00〜15:00",
+    "dates": [
+      {
+        "endDate": "2026-04-24",
+        "endTime": "15:00",
+        "startDate": "2026-04-24",
+        "startTime": "12:00"
+      }
+    ],
+    "endDate": "2026-04-24",
+    "endTime": "15:00",
+    "id": 94,
+    "locations": [
+      "バッティングブースA",
+      "バッティングブースB"
+    ],
+    "manager": "山村",
+    "notes": "",
+    "participants": "",
+    "snsAvailableFrom": "",
+    "snsPR": "not-allowed",
+    "startDate": "2026-04-24",
+    "startTime": "12:00",
+    "title": "男子野球部練習"
+  },
+  {
+    "cardColor": "",
+    "category": "other",
+    "categoryText": "練習",
+    "date": "4月24日 09:00〜17:00",
+    "dates": [
+      {
+        "endDate": "2026-04-24",
+        "endTime": "17:00",
+        "startDate": "2026-04-24",
+        "startTime": "09:00"
+      }
+    ],
+    "endDate": "2026-04-24",
+    "endTime": "17:00",
+    "id": 95,
+    "locations": [
+      "パワーエリア"
+    ],
+    "manager": "山村",
+    "notes": "",
+    "participants": "20",
+    "snsAvailableFrom": "",
+    "snsPR": "not-allowed",
+    "startDate": "2026-04-24",
+    "startTime": "09:00",
+    "title": "男子野球部練習"
+  },
+  {
+    "cardColor": "",
+    "category": "other",
+    "categoryText": "パーソナルレッスン",
+    "date": "4月22日 16:00〜16:45",
+    "dates": [
+      {
+        "endDate": "2026-04-22",
+        "endTime": "16:45",
+        "startDate": "2026-04-22",
+        "startTime": "16:00"
+      }
+    ],
+    "endDate": "2026-04-22",
+    "endTime": "16:45",
+    "id": 96,
+    "locations": [
+      "バッティングブースB"
+    ],
+    "manager": "曽川",
+    "notes": "",
+    "participants": "1",
+    "snsAvailableFrom": "",
+    "snsPR": "pending",
+    "startDate": "2026-04-22",
+    "startTime": "16:00",
+    "title": "パーソナルレッスン（曽川）"
+  },
+  {
+    "cardColor": "",
+    "category": "other",
+    "categoryText": "練習",
+    "date": "4月22日 12:00〜13:00",
+    "dates": [
+      {
+        "endDate": "2026-04-22",
+        "endTime": "13:00",
+        "startDate": "2026-04-22",
+        "startTime": "12:00"
+      }
+    ],
+    "endDate": "2026-04-22",
+    "endTime": "13:00",
+    "id": 97,
+    "locations": [
+      "パワーエリア"
+    ],
+    "manager": "大塚",
+    "notes": "",
+    "participants": "３",
+    "snsAvailableFrom": "",
+    "snsPR": "not-allowed",
+    "startDate": "2026-04-22",
+    "startTime": "12:00",
+    "title": "AGK高等学院練習"
+  },
+  {
+    "cardColor": "",
+    "category": "other",
+    "categoryText": "練習",
+    "date": "4月22日 15:00〜17:00",
+    "dates": [
+      {
+        "endDate": "2026-04-22",
+        "endTime": "17:00",
+        "startDate": "2026-04-22",
+        "startTime": "15:00"
+      }
+    ],
+    "endDate": "2026-04-22",
+    "endTime": "17:00",
+    "id": 98,
+    "locations": [
+      "パワーエリア",
+      "パワーエリア"
+    ],
+    "manager": "大塚",
+    "notes": "",
+    "participants": "",
+    "snsAvailableFrom": "",
+    "snsPR": "pending",
+    "startDate": "2026-04-22",
+    "startTime": "15:00",
+    "title": "AGK高等学院練習"
+  },
+  {
+    "cardColor": "",
+    "category": "other",
+    "categoryText": "アカデミー",
+    "date": "4月30日 18:00〜20:00",
+    "dates": [
+      {
+        "endDate": "2026-04-30",
+        "endTime": "20:00",
+        "startDate": "2026-04-30",
+        "startTime": "18:00"
+      }
+    ],
+    "endDate": "2026-04-30",
+    "endTime": "20:00",
+    "id": 99,
+    "locations": [
+      "バッティングブースA"
+    ],
+    "manager": "曽川",
+    "notes": "",
+    "participants": "",
+    "snsAvailableFrom": "",
+    "snsPR": "pending",
+    "startDate": "2026-04-30",
+    "startTime": "18:00",
+    "title": "個人レッスン(曽川)"
+  },
+  {
+    "cardColor": "",
+    "category": "other",
+    "categoryText": "その他",
+    "date": "4月25日 15:00〜17:00",
+    "dates": [
+      {
+        "endDate": "2026-04-25",
+        "endTime": "17:00",
+        "startDate": "2026-04-25",
+        "startTime": "15:00"
+      }
+    ],
+    "endDate": "2026-04-25",
+    "endTime": "17:00",
+    "id": 100,
+    "locations": [
+      "室内練習場",
+      "バッティングブースA",
+      "バッティングブースB",
+      "打撃エリア",
+      "投手測定エリア",
+      "パワーエリア"
+    ],
+    "manager": "山村",
+    "notes": "",
+    "participants": "40",
+    "snsAvailableFrom": "",
+    "snsPR": "not-allowed",
+    "startDate": "2026-04-25",
+    "startTime": "15:00",
+    "title": "AGK男子野球部練習"
+  },
+  {
+    "cardColor": "",
+    "category": "other",
+    "categoryText": "練習",
+    "date": "4月26日 13:00〜17:00",
+    "dates": [
+      {
+        "endDate": "2026-04-26",
+        "endTime": "17:00",
+        "startDate": "2026-04-26",
+        "startTime": "13:00"
+      }
+    ],
+    "endDate": "2026-04-26",
+    "endTime": "17:00",
+    "id": 101,
+    "locations": [
+      "バッティングブースA",
+      "打撃エリア",
+      "投手測定エリア"
+    ],
+    "manager": "山村",
+    "notes": "",
+    "participants": "40",
+    "snsAvailableFrom": "",
+    "snsPR": "not-allowed",
+    "startDate": "2026-04-26",
+    "startTime": "13:00",
+    "title": "AGK男子野球部練習"
+  },
+  {
+    "cardColor": "",
+    "category": "other",
+    "categoryText": "練習",
+    "date": "4月23日 12:00〜13:00",
+    "dates": [
+      {
+        "endDate": "2026-04-23",
+        "endTime": "13:00",
+        "startDate": "2026-04-23",
+        "startTime": "12:00"
+      }
+    ],
+    "endDate": "2026-04-23",
+    "endTime": "13:00",
+    "id": 102,
+    "locations": [
+      "パワーエリア"
+    ],
+    "manager": "大塚",
+    "notes": "",
+    "participants": "6",
+    "snsAvailableFrom": "",
+    "snsPR": "not-allowed",
+    "startDate": "2026-04-23",
+    "startTime": "12:00",
+    "title": "AGK高等学院練習"
+  },
+  {
+    "cardColor": "",
+    "category": "other",
+    "categoryText": "アカデミー",
+    "date": "4月30日 他1件",
+    "dates": [
+      {
+        "endDate": "2026-04-30",
+        "endTime": "20:00",
+        "startDate": "2026-04-30",
+        "startTime": "16:00"
+      },
+      {
+        "endDate": "2026-05-07",
+        "endTime": "21:00",
+        "startDate": "2026-05-07",
+        "startTime": "16:00"
+      }
+    ],
+    "endDate": "2026-05-07",
+    "endTime": "20:00",
+    "id": 103,
+    "locations": [
+      "バッティングブースB"
+    ],
+    "manager": "川相",
+    "notes": "",
+    "participants": "",
+    "snsAvailableFrom": "",
+    "snsPR": "pending",
+    "startDate": "2026-04-30",
+    "startTime": "16:00",
+    "title": "個人レッスン(川相)"
+  },
+  {
+    "cardColor": "#c9ee11",
+    "category": "other",
+    "categoryText": "社内イベント",
+    "date": "5月5日 他11件",
+    "dates": [
+      {
+        "endDate": "2026-05-05",
+        "endTime": "16:00",
+        "startDate": "2026-05-05",
+        "startTime": "14:00"
+      },
+      {
+        "endDate": "2026-05-06",
+        "endTime": "16:00",
+        "startDate": "2026-05-06",
+        "startTime": "14:00"
+      },
+      {
+        "endDate": "2026-05-08",
+        "endTime": "15:00",
+        "startDate": "2026-05-08",
+        "startTime": "09:00"
+      },
+      {
+        "endDate": "2026-05-12",
+        "endTime": "16:00",
+        "startDate": "2026-05-12",
+        "startTime": "14:00"
+      },
+      {
+        "endDate": "2026-05-13",
+        "endTime": "16:00",
+        "startDate": "2026-05-13",
+        "startTime": "14:00"
+      },
+      {
+        "endDate": "2026-05-15",
+        "endTime": "15:00",
+        "startDate": "2026-05-15",
+        "startTime": "09:00"
+      },
+      {
+        "endDate": "2026-05-19",
+        "endTime": "16:00",
+        "startDate": "2026-05-19",
+        "startTime": "14:00"
+      },
+      {
+        "endDate": "2026-05-20",
+        "endTime": "16:00",
+        "startDate": "2026-05-20",
+        "startTime": "14:00"
+      },
+      {
+        "endDate": "2026-05-22",
+        "endTime": "15:00",
+        "startDate": "2026-05-22",
+        "startTime": "09:00"
+      },
+      {
+        "endDate": "2026-05-26",
+        "endTime": "16:00",
+        "startDate": "2026-05-26",
+        "startTime": "14:00"
+      },
+      {
+        "endDate": "2026-05-27",
+        "endTime": "16:00",
+        "startDate": "2026-05-27",
+        "startTime": "14:00"
+      },
+      {
+        "endDate": "2026-05-29",
+        "endTime": "15:00",
+        "startDate": "2026-05-29",
+        "startTime": "09:00"
+      }
+    ],
+    "endDate": "2026-05-29",
+    "endTime": "16:00",
+    "id": 104,
+    "locations": [
+      "スタジオ"
+    ],
+    "manager": "木下　瑞樹",
+    "notes": "",
+    "participants": "10",
+    "snsAvailableFrom": "",
+    "snsPR": "pending",
+    "startDate": "2026-05-05",
+    "startTime": "14:00",
+    "title": "健康アカデミー"
+  }
+]

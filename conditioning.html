@@ -1,0 +1,500 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>コンディショニングサポート | エイジェックスポーツ科学総合センター</title>
+  <meta name="description"
+    content="エイジェックスポーツ科学総合センターのコンディショニングサポートページです。最新機器、担当スタッフ、料金、お申込みまでの流れを確認できます。" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Zen+Kaku+Gothic+New:wght@400;500;700;900&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="conditioning.css" />
+</head>
+
+<body class="conditioning-page">
+  <a class="skip-link" href="#main">本文へ移動</a>
+
+  <div class="mobile-cta" aria-label="モバイルCTA">
+    <a href="#application" class="mobile-cta__item mobile-cta__item--primary">申込フォーム</a>
+    <a href="#pricing" class="mobile-cta__item">料金</a>
+    <a href="tel:0282-25-8288" class="mobile-cta__item">電話する</a>
+  </div>
+
+  <div class="floating-cta" aria-label="固定CTA">
+    <a href="#application" class="floating-cta__button">申込フォームへ</a>
+  </div>
+
+  <header class="site-header" id="top">
+    <div class="container site-header__inner">
+      <a href="index.html" class="brand" aria-label="エイジェックスポーツ科学総合センター トップへ">
+        <span class="brand__mark">
+          <img src="assets/agekke-logo-mark.png" alt="エイジェックロゴ" />
+        </span>
+        <span class="brand__text">
+          <strong>エイジェックスポーツ科学総合センター</strong>
+          <small>AGEKKE SPORTS SCIENCE CENTER</small>
+        </span>
+      </a>
+
+      <nav class="desktop-nav" aria-label="グローバルナビゲーション">
+        <a href="index.html" class="desktop-nav__link">HOME</a>
+        <a href="index.html#access" class="desktop-nav__link">施設について</a>
+        <div class="desktop-nav__item">
+          <a href="index.html#services" class="desktop-nav__link desktop-nav__link--current"
+            aria-haspopup="true">サービスメニュー</a>
+          <div class="desktop-nav__dropdown" aria-label="サービス一覧">
+            <a href="index.html#plan-analysis">アローズラボ・ジム</a>
+            <a href="academy.html">アカデミー</a>
+            <a href="index.html#plan-measurement">パフォーマンス測定</a>
+            <a href="conditioning.html">コンディショニングサポート</a>
+            <a href="academy-personal.html">個人レッスン</a>
+            <a href="facility-rental.html">施設貸出</a>
+          </div>
+        </div>
+        <a href="index.html#news" class="desktop-nav__link">ニュース</a>
+        <a href="index.html#partners" class="desktop-nav__link">タイアップ</a>
+        <a href="index.html#contact" class="desktop-nav__link">お問い合わせ</a>
+      </nav>
+
+      <div class="header-actions">
+        <a href="tel:0282-25-8288" class="header-actions__tel">0282-25-8288</a>
+        <a href="https://agekke-ssc.com/contact/" target="_blank" rel="noreferrer"
+          class="button button--primary">お問い合わせ</a>
+        <button class="menu-button" type="button" aria-expanded="false" aria-controls="mobile-nav"
+          aria-label="メニューを開く">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <aside class="mobile-nav" id="mobile-nav" aria-hidden="true">
+    <div class="mobile-nav__panel">
+      <div class="mobile-nav__head">
+        <div>
+          <p class="mobile-nav__eyebrow">MENU</p>
+          <p class="mobile-nav__title">ご利用案内</p>
+        </div>
+        <button class="mobile-nav__close" type="button" aria-label="メニューを閉じる">閉じる</button>
+      </div>
+
+      <nav class="mobile-nav__links" aria-label="モバイルナビゲーション">
+        <a href="index.html">HOME</a>
+        <a href="index.html#access">施設について</a>
+        <a href="index.html#services">サービスメニュー</a>
+        <a href="index.html#plan-analysis">アローズラボ・ジム</a>
+        <a href="academy.html">アカデミー</a>
+        <a href="index.html#plan-measurement">パフォーマンス測定</a>
+        <a href="conditioning.html">コンディショニングサポート</a>
+        <a href="academy-personal.html">個人レッスン</a>
+        <a href="facility-rental.html">施設貸出</a>
+        <a href="index.html#news">ニュース</a>
+        <a href="index.html#partners">タイアップ</a>
+        <a href="index.html#contact">お問い合わせ</a>
+      </nav>
+
+      <div class="mobile-nav__cta">
+        <a href="#application" class="button button--primary">申込フォームへ</a>
+        <a href="tel:0282-25-8288" class="button button--ghost">電話で相談</a>
+      </div>
+    </div>
+  </aside>
+
+  <main id="main">
+    <section class="conditioning-hero">
+      <div class="container conditioning-hero__inner">
+        <div class="conditioning-hero__copy reveal">
+          <p class="conditioning-hero__eyebrow">CONDITIONING SUPPORT</p>
+          <h1>コンディショニングサポート</h1>
+          <p class="conditioning-hero__lead">
+            クライアントに寄り添ったオーダーメイドのサポートを、
+            現場経験のある理学療法士・トレーナーがご案内します。
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section conditioning-nav">
+      <div class="container">
+        <div class="conditioning-nav__links reveal">
+          <a href="#equipment">最先端機材</a>
+          <a href="#staff">担当スタッフ</a>
+          <a href="#pricing">料金</a>
+          <a href="#flow">お申込みまでの流れ</a>
+          <a href="#application">お申込みフォーム</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section conditioning-intro">
+      <div class="container">
+        <div class="conditioning-feature reveal">
+          <div class="conditioning-feature__media">
+            <img src="images/hero-conditioning.png" alt="コンディショニング施術の様子" />
+          </div>
+          <div class="conditioning-feature__body">
+            <p class="eyebrow">Made To Measure</p>
+            <h2>状態に合わせて、最適なケアを組み立てます</h2>
+            <p>
+              怪我からの早期復帰、傷害予防、疲労回復、日常生活における身体の不調まで、
+              一人ひとりの状態や目標に合わせたサポートを行います。
+            </p>
+            <div class="conditioning-facts">
+              <article class="conditioning-facts__item">
+                <span>SUPPORT</span>
+                <strong>オーダーメイド対応</strong>
+                <p>競技復帰から日常の不調改善まで、目的に合わせて施術・評価を調整します。</p>
+              </article>
+              <article class="conditioning-facts__item">
+                <span>EQUIPMENT</span>
+                <strong>最新機器を完備</strong>
+                <p>超音波診断装置や物理療法機器を活用し、状態を見ながらケアを進めます。</p>
+              </article>
+              <article class="conditioning-facts__item">
+                <span>STAFF</span>
+                <strong>理学療法士が担当</strong>
+                <p>現場経験のあるセラピスト・トレーナーが、継続的な改善を支えます。</p>
+              </article>
+              <article class="conditioning-facts__item">
+                <span>FEE</span>
+                <strong>小学生 4,400円から</strong>
+                <p>学年・年代ごとに料金が明確で、初回の所要時間も確認できます。</p>
+              </article>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section conditioning-section" id="equipment">
+      <div class="container">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Equipment</p>
+          <h2>最先端機材</h2>
+          <p>機器の特性を活かし、評価とコンディショニングを組み合わせながら状態改善をサポートします。</p>
+        </div>
+
+        <div class="conditioning-equipment-grid">
+          <article class="conditioning-equipment-card reveal">
+            <div class="conditioning-equipment-card__media">
+              <span>01</span>
+              <strong>ULTRASOUND</strong>
+            </div>
+            <div class="conditioning-equipment-card__body">
+              <h3>超音波診断装置</h3>
+              <p>骨・筋肉・靭帯・神経などの動きや状態を可視化。</p>
+            </div>
+          </article>
+
+          <article class="conditioning-equipment-card reveal">
+            <div class="conditioning-equipment-card__media">
+              <span>02</span>
+              <strong>RADIO STIM</strong>
+            </div>
+            <div class="conditioning-equipment-card__body">
+              <h3>ラジオスティム</h3>
+              <p>体内に深部熱を発生させ、疼痛抑制、筋・関節の柔軟性、可動域改善を行う。</p>
+            </div>
+          </article>
+
+          <article class="conditioning-equipment-card reveal">
+            <div class="conditioning-equipment-card__media">
+              <span>03</span>
+              <strong>ES-8000</strong>
+            </div>
+            <div class="conditioning-equipment-card__body">
+              <h3>ES-8000</h3>
+              <p>立体的な電気刺激(3D治療モード)により、幅広く効果的な治療を実現。</p>
+            </div>
+          </article>
+
+          <article class="conditioning-equipment-card reveal">
+            <div class="conditioning-equipment-card__media">
+              <span>04</span>
+              <strong>ESTIMUS</strong>
+            </div>
+            <div class="conditioning-equipment-card__body">
+              <h3>ESTIMUS/EU910</h3>
+              <p>電気刺激と超音波モードを搭載したコンビネーション治療器。</p>
+            </div>
+          </article>
+
+          <article class="conditioning-equipment-card reveal">
+            <div class="conditioning-equipment-card__media">
+              <span>05</span>
+              <strong>OSTEOTRON</strong>
+            </div>
+            <div class="conditioning-equipment-card__body">
+              <h3>オステオトロン</h3>
+              <p>低出力パルス超音波(LIPUS)による音圧効果で骨の形成を促進し治癒期間を約40％短縮。</p>
+            </div>
+          </article>
+
+          <article class="conditioning-equipment-card reveal">
+            <div class="conditioning-equipment-card__media">
+              <span>06</span>
+              <strong>MEDOMER</strong>
+            </div>
+            <div class="conditioning-equipment-card__body">
+              <h3>ドクターメドマーDM-4S</h3>
+              <p>空気圧を利用した波動型のマッサージ器。血行やリンパの流れを促進し、通常のむくみや脚の疲れに効果的。</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section conditioning-section conditioning-section--soft" id="staff">
+      <div class="container">
+        <div class="conditioning-staff-head reveal">
+          <h2 class="conditioning-staff-title"><span>St</span>aff</h2>
+        </div>
+
+        <div class="conditioning-staff-list">
+          <article class="conditioning-staff-profile reveal">
+            <div class="conditioning-staff-profile__photo">
+              <img src="images/matsuhashi.png" alt="松橋 朝也" />
+            </div>
+            <div class="conditioning-staff-profile__table-wrap">
+              <table class="conditioning-staff-table">
+                <tbody>
+                  <tr>
+                    <th>氏名</th>
+                    <td>松橋　朝也</td>
+                  </tr>
+                  <tr>
+                    <th>保有資格</th>
+                    <td>
+                      理学療法士<br />
+                      JATI-ATI<br />
+                      日本赤十字社救急法救急員
+                    </td>
+                  </tr>
+                  <tr>
+                    <th>経歴</th>
+                    <td>
+                      中部大学<br />
+                      かつしか江戸川病院<br />
+                      エイジェック硬式野球部トレーナー(都市対抗大会帯同)<br />
+                      白鷗大学硬式野球部トレーナー<br />
+                      茨城県立下館第一高等学校硬式野球部トレーナー
+                    </td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </article>
+
+          <article class="conditioning-staff-profile reveal">
+            <div class="conditioning-staff-profile__photo">
+              <img src="images/sugaya.png" alt="菅谷 力也" />
+            </div>
+            <div class="conditioning-staff-profile__table-wrap">
+              <table class="conditioning-staff-table">
+                <tbody>
+                  <tr>
+                    <th>氏名</th>
+                    <td>菅谷　力也</td>
+                  </tr>
+                  <tr>
+                    <th>保有資格</th>
+                    <td>
+                      理学療法士<br />
+                      JATI-ATI<br />
+                      NASM-PES/CES<br />
+                      日本赤十字社救急法救急員
+                    </td>
+                  </tr>
+                  <tr>
+                    <th>経歴</th>
+                    <td>
+                      千葉・柏リハビリテーション学院<br />
+                      とちぎメディカルセンターしもつが<br />
+                      エイジェック硬式野球部トレーナー(都市対抗大会/日本選手権大会帯同)<br />
+                      白鷗大学硬式野球部トレーナー<br />
+                      アジアウィンターリーグ2024　JABA選抜トレーナー<br />
+                      栃木県立石橋高等学校硬式野球部トレーナー
+                    </td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section conditioning-section" id="pricing">
+      <div class="container">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Fee</p>
+          <h2>料金</h2>
+          <p>初回の所要時間と2回目以降の料金を年代別に整理しています。</p>
+        </div>
+
+        <div class="conditioning-pricing reveal">
+          <div class="conditioning-table-wrap">
+            <table class="conditioning-table">
+              <thead>
+                <tr>
+                  <th>カテゴリ</th>
+                  <th>料金(税込、2回目以降)</th>
+                  <th>時間</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>小学生</td>
+                  <td>4,400円</td>
+                  <td>初回75分 / 2回目以降60分</td>
+                </tr>
+                <tr>
+                  <td>中学生</td>
+                  <td>5,500円</td>
+                  <td>初回75分 / 2回目以降60分</td>
+                </tr>
+                <tr>
+                  <td>高校生</td>
+                  <td>6,600円</td>
+                  <td>初回75分 / 2回目以降60分</td>
+                </tr>
+                <tr>
+                  <td>大学生</td>
+                  <td>6,600円</td>
+                  <td>初回75分 / 2回目以降60分</td>
+                </tr>
+                <tr>
+                  <td>一般</td>
+                  <td>7,700円</td>
+                  <td>初回75分 / 2回目以降60分</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <div class="conditioning-pricing__notes">
+            <p>※初回のみ、上記料金に追加して2,000円(税込、カルテ作成料等)を頂戴いたします。</p>
+            <p>※社会人学生は一般料金となります。</p>
+            <p>※健康保険適応外です。</p>
+            <p>※症状によっては、医療機関の受診をお願いする場合がございます。</p>
+            <p>※体組成を初回無料、2回目以降1,000円（税込）で測定できます。</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section conditioning-section conditioning-section--soft" id="flow">
+      <div class="container">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Flow</p>
+          <h2>お申込みまでの流れ</h2>
+          <p>お問い合わせから予約確定までの流れを、4ステップで確認できます。</p>
+        </div>
+
+        <ol class="conditioning-flow__list">
+          <li class="reveal">フォームにてお申込み</li>
+          <li class="reveal">メールのやり取りにて予約日時決定</li>
+          <li class="reveal">当センター予約システムにてお支払い</li>
+          <li class="reveal">お申込み完了</li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="section conditioning-section" id="application">
+      <div class="container">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Form</p>
+          <h2>お申込みフォーム</h2>
+          <p>*必須項目です。個人情報保護方針をお読みになり、同意をお願いいたします。</p>
+        </div>
+
+        <div class="conditioning-contact__box reveal">
+          <div>
+            <p class="eyebrow">Application</p>
+            <h3>お申込みはこちらから</h3>
+            <p>フォーム内容の確認や具体的なご相談は、公式窓口からも進められるようにしています。</p>
+          </div>
+          <div class="conditioning-contact__actions">
+            <a href="https://agekke-ssc.com/conditioning/" target="_blank" rel="noreferrer"
+              class="button button--primary">公式フォームへ進む</a>
+            <a href="https://agekke-ssc.com/contact/" target="_blank" rel="noreferrer"
+              class="button button--ghost">お問い合わせ</a>
+          </div>
+        </div>
+
+        <form class="conditioning-form reveal">
+          <div class="conditioning-form__policy">
+            <label class="conditioning-check">
+              <input type="checkbox" />
+              <span>個人情報保護方針に同意する</span>
+            </label>
+            <a href="https://agekke-ssc.com/privacy-policy/" target="_blank" rel="noreferrer">個人情報保護方針について</a>
+          </div>
+
+          <div class="conditioning-form__grid">
+            <label class="conditioning-field">
+              <span>氏名*</span>
+              <input type="text" name="name" placeholder="例）山田 太郎" />
+            </label>
+            <label class="conditioning-field">
+              <span>氏名（ふりがな）*</span>
+              <input type="text" name="kana" placeholder="例）やまだ たろう" />
+            </label>
+            <label class="conditioning-field">
+              <span>メールアドレス*</span>
+              <input type="email" name="email" placeholder="example@agekke.co.jp" />
+            </label>
+            <label class="conditioning-field">
+              <span>メールアドレス(確認用)*</span>
+              <input type="email" name="email_confirm" placeholder="example@agekke.co.jp" />
+            </label>
+            <label class="conditioning-field conditioning-field--full">
+              <span>ご職業/学生の方は学年*</span>
+              <input type="text" name="occupation" placeholder="例）高校2年生 / 会社員" />
+            </label>
+            <label class="conditioning-field conditioning-field--full">
+              <span>症状（可能な限り詳細に記載してください）*</span>
+              <textarea name="symptoms" rows="6"
+                placeholder="例）右肩の痛み、投球時に違和感、いつからか など"></textarea>
+            </label>
+            <label class="conditioning-field conditioning-field--full">
+              <span>上記症状で受診した医療機関（未受診の場合はなしと記載してください）*</span>
+              <textarea name="medical" rows="5" placeholder="例）○○整形外科 / なし"></textarea>
+            </label>
+          </div>
+        </form>
+
+        <p class="conditioning-form__note reveal">
+          このサイトはreCAPTCHAによって保護されており、Googleのプライバシーポリシーと利用規約が適用されます。
+        </p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container site-footer__inner">
+      <div>
+        <p class="site-footer__brand">エイジェックスポーツ科学総合センター</p>
+        <p>〒328-0042 栃木県栃木市沼和田町21-3</p>
+      </div>
+      <div class="site-footer__links">
+        <a href="index.html">HOME</a>
+        <a href="#equipment">EQUIPMENT</a>
+        <a href="#staff">STAFF</a>
+        <a href="#pricing">FEE</a>
+        <a href="#application">FORM</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+
+</html>

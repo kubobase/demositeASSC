@@ -1,0 +1,530 @@
+﻿<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>エイジェックスポーツ科学総合センター | アカデミー個人レッスンのご案内</title>
+  <meta name="description" content="エイジェックスポーツ科学総合センターのアカデミー個人レッスン案内。打撃・投球・守備・走塁を、小学生から高校生までマンツーマンで丁寧に指導いたします。">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Barlow:wght@500;700;800;900&family=Noto+Sans+JP:wght@400;500;700;900&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="academy-personal.css">
+</head>
+
+<body class="academy-personal-page">
+  <a class="skip-link" href="#main">本文へ移動</a>
+  <div class="mobile-cta" aria-label="モバイルCTA">
+    <a href="#contact" class="mobile-cta__item mobile-cta__item--primary">申込</a>
+    <a href="#price" class="mobile-cta__item">料金</a>
+    <a href="#flow" class="mobile-cta__item">流れ</a>
+  </div>
+
+  <div class="floating-cta" aria-label="固定CTA">
+    <a href="#contact" class="floating-cta__button">体験・相談を申し込む</a>
+  </div>
+
+  <div class="site-shell">
+    <header class="site-header" id="top">
+      <div class="container site-header__inner">
+        <a href="index.html" class="brand" aria-label="エイジェックスポーツ科学総合センター トップへ">
+          <span class="brand__mark">
+            <img src="assets/agekke-logo-mark.png" alt="エイジェックロゴ">
+          </span>
+          <span class="brand__text">
+            <strong>エイジェックスポーツ科学総合センター</strong>
+            <small>AGEKKE SPORTS SCIENCE CENTER</small>
+          </span>
+        </a>
+
+        <nav class="desktop-nav" aria-label="グローバルナビゲーション">
+          <a href="index.html" class="desktop-nav__link">HOME</a>
+          <a href="index.html#access" class="desktop-nav__link">施設について</a>
+          <div class="desktop-nav__item">
+            <a href="index.html#services" class="desktop-nav__link desktop-nav__link--current"
+              aria-haspopup="true">サービスメニュー</a>
+            <div class="desktop-nav__dropdown" aria-label="サービス一覧">
+              <a href="index.html#plan-analysis">測定・分析サポート</a>
+              <a href="academy.html">アカデミー</a>
+              <a href="index.html#plan-measurement">パフォーマンス測定</a>
+              <a href="conditioning.html">コンディショニング</a>
+              <a href="academy-personal.html">個人レッスン</a>
+              <a href="facility-rental.html">施設貸出</a>
+            </div>
+          </div>
+          <a href="index.html#news" class="desktop-nav__link">ニュース</a>
+          <a href="index.html#partners" class="desktop-nav__link">タイアップ</a>
+          <a href="index.html#contact" class="desktop-nav__link">お問合せ</a>
+        </nav>
+
+        <div class="header-actions">
+          <a href="tel:0282-25-8288" class="header-actions__tel">0282-25-8288</a>
+          <a href="https://agekke-ssc.com/contact/" target="_blank" rel="noreferrer"
+            class="button button--primary">体験予約</a>
+          <button class="menu-button" type="button" aria-expanded="false" aria-controls="mobile-nav"
+            aria-label="メニューを開く">
+            <span></span>
+            <span></span>
+            <span></span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <aside class="mobile-nav" id="mobile-nav" aria-hidden="true">
+      <div class="mobile-nav__panel">
+        <div class="mobile-nav__head">
+          <div>
+            <p class="mobile-nav__eyebrow">MENU</p>
+            <p class="mobile-nav__title">ご利用案内</p>
+          </div>
+          <button class="mobile-nav__close" type="button" aria-label="メニューを閉じる">閉じる</button>
+        </div>
+
+        <nav class="mobile-nav__links" aria-label="モバイルナビゲーション">
+          <a href="index.html">HOME</a>
+          <a href="index.html#access">施設について</a>
+          <a href="index.html#services">サービスメニュー</a>
+          <a href="index.html#plan-analysis">測定・分析サポート</a>
+          <a href="academy.html">アカデミー入会</a>
+          <a href="index.html#plan-measurement">パフォーマンス測定</a>
+          <a href="conditioning.html">コンディショニング</a>
+          <a href="academy-personal.html">個人レッスン</a>
+          <a href="facility-rental.html">施設貸出</a>
+          <a href="index.html#news">ニュース</a>
+          <a href="index.html#partners">タイアップ</a>
+          <a href="index.html#contact">お問合せ</a>
+        </nav>
+
+        <div class="mobile-nav__cta">
+          <a href="https://agekke-ssc.com/contact/" target="_blank" rel="noreferrer"
+            class="button button--primary">体験予約</a>
+          <a href="tel:0282-25-8288" class="button button--ghost">電話で予約</a>
+        </div>
+      </div>
+    </aside>
+
+    <header class="legacy-header" hidden>
+      <div class="container header-inner">
+        <a class="brand" href="#top" aria-label="トップへ戻る">
+          <span class="brand-mark">AS</span>
+          <span class="brand-text">
+            <strong>エイジェックスポーツ科学総合センター</strong>
+            <small>PERSONAL LESSON GUIDE</small>
+          </span>
+        </a>
+
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="メニューを開く">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+
+        <nav class="site-nav" id="site-nav" aria-label="主要メニュー">
+          <a href="#pickup">特長</a>
+          <a href="#program">お客様の声</a>
+          <a href="#price">料金</a>
+          <a href="#flow">流れ</a>
+          <a href="#contact">申込み</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main">
+      <section class="academy-hero academy-hero--personal">
+        <div class="container academy-hero__inner academy-hero__inner--personal">
+          <p class="academy-hero__eyebrow academy-hero__eyebrow--personal">PERSONAL LESSON</p>
+          <h1>個人レッスン</h1>
+        </div>
+      </section>
+
+      <section class="section academy-nav academy-nav--personal">
+        <div class="container">
+          <div class="academy-nav__links academy-nav__links--personal">
+            <a href="#pickup">レッスンの特長</a>
+            <a href="#price">料金・お申込み</a>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section-light section-photo-story section-photo-story-pickup" id="pickup">
+        <div class="section-photo-collage" aria-hidden="true">
+          <span class="section-photo-surface section-photo-surface-main"></span>
+          <span class="section-photo-surface section-photo-surface-sub"></span>
+          <span class="section-photo-glow"></span>
+        </div>
+        <div class="container section-photo-content">
+          <div class="section-heading reveal">
+            <p class="section-label">ACADEMY LESSON</p>
+            <h2 class="section-title-jp">
+              <span>一人ひとりに合わせた</span>
+              <strong>個別指導</strong>
+            </h2>
+            <p>
+              フォーム改善だけでなく、考え方や取り組み方まで含めてサポートするのが、アカデミー個人レッスンの特長です。
+              現在の課題や目標を丁寧に伺いながら、走攻守それぞれに必要なメニューを組み立て、着実なレベルアップへつなげます。
+            </p>
+          </div>
+
+          <div class="pickup-grid">
+            <article class="pickup-card pickup-card-pitching pickup-card-photo reveal">
+              <span class="card-tag">PITCHING</span>
+              <h3>投球</h3>
+              <p>再現性の高いフォームづくりから、出力の伝え方、コントロール向上まで目的に合わせて丁寧に指導いたします。</p>
+
+            </article>
+            <article class="pickup-card pickup-card-fielding pickup-card-photo reveal">
+              <span class="card-tag">FIELDING</span>
+              <h3>守備</h3>
+              <p>捕球姿勢、フットワーク、ハンドリング、送球までを一つひとつ確認し、安定した守備力の習得を目指します。</p>
+
+            </article>
+            <article class="pickup-card pickup-card-batting pickup-card-photo reveal">
+              <span class="card-tag">BATTING</span>
+              <h3>打撃</h3>
+              <p>スイング軌道、タイミング、下半身の使い方などを整理し、実戦で結果につながる打撃を磨きます。</p>
+
+            </article>
+            <article class="pickup-card pickup-card-price pickup-card-photo reveal">
+              <span class="card-tag">RUNNING</span>
+              <h3>走塁</h3>
+              <p>スタート、リード、加速、ベースランニングの判断まで、試合で差がつく走塁技術を身につけます。</p>
+
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section-white section-photo-story section-photo-story-program" id="program">
+        <div class="section-photo-collage" aria-hidden="true">
+          <span class="section-photo-surface section-photo-surface-main"></span>
+          <span class="section-photo-surface section-photo-surface-sub"></span>
+          <span class="section-photo-glow"></span>
+        </div>
+        <div class="container section-photo-content">
+          <div class="section-heading reveal">
+            <p class="section-label">CUSTOMER VOICE</p>
+            <h2 class="section-title-jp">
+              <span>実際に受講された方からの</span>
+              <strong>お客様の声</strong>
+            </h2>
+            <p>
+              レッスンを受講された方や保護者の皆様からいただいたご感想をご紹介いたします。
+              <span class="no-break">左右にスライドしながら、</span>アカデミー個人レッスンの雰囲気や実際の変化をご覧いただけます。
+            </p>
+          </div>
+
+          <div class="voice-carousel reveal" data-voice-carousel>
+            <div class="voice-stage" data-voice-stage aria-live="polite">
+              <article class="voice-card" data-voice-card>
+                <div class="voice-card-top">
+                  <span class="service-number">01</span>
+                </div>
+                <p class="voice-type">小学生 保護者様（H.S／9歳・野球歴6年）</p>
+                <h3>プレーへの意識が変わり、成長を実感しています。</h3>
+                <p>
+                  受講前は、ボールが取れない・打てない、遠くまで投げられないといった課題があり、学童野球だけでは練習が足りていないと感じていました。
+                  野球教室がなくなったことをきっかけに、個別で見てもらえる環境を求めて受講しました。
+                  どの先生も優しく丁寧に教えてくださり、子どもの良い所を上手に引き出してくれるため、楽しく通えています。
+                  色々なプレーが積極的になり、全体的に上達してきています。今では練習に通うのを楽しみにしています。
+                </p>
+              </article>
+
+              <article class="voice-card" data-voice-card>
+                <div class="voice-card-top">
+                  <span class="service-number">02</span>
+                </div>
+                <p class="voice-type">小学生（H.H／10歳・野球歴6年）</p>
+                <h3>フォームが安定し、ヒットが打てるようになりました。</h3>
+                <p>
+                  受講前は、打球が弱く、フォームが安定しないことに悩んでいました。
+                  個別で見てもらいたいと思い、受講を決めました。
+                  指導は分かりやすく、全体的に良かったと感じています。
+                  フォームが安定してきたことで、ヒットが打てるようになりました。
+                </p>
+              </article>
+
+              <article class="voice-card" data-voice-card>
+                <div class="voice-card-top">
+                  <span class="service-number">03</span>
+                </div>
+                <p class="voice-type">小学生（S.K／12歳・野球歴5年）</p>
+                <h3>打球・投球ともに飛距離が伸び、野球への意欲が高まりました。</h3>
+                <p>
+                  受講前は、打球が弱いことや、守備の際にボールを怖がってしまうことに悩んでいました。
+                  全体練習では上達が難しいと感じ、元プロ野球選手に指導してもらえる点に魅力を感じて受講を決めました。
+                  指導は分かりやすく、子どもに対して扱いやすく指導していただける点が良かったです。
+                  打球・投球ともに飛距離が伸び、試合に出られる機会も増えました。以前より野球が好きになっています。
+                </p>
+              </article>
+
+              <article class="voice-card" data-voice-card>
+                <div class="voice-card-top">
+                  <span class="service-number">04</span>
+                </div>
+                <p class="voice-type">中学1年生 保護者様</p>
+                <h3>守備と走塁の細かな部分まで見ていただけて、試合での動きが変わりました。</h3>
+                <p>
+                  本人の課題を丁寧に聞き取ったうえで、必要なメニューを提案してくださるのがありがたいです。
+                  レッスンを重ねるごとに、プレーへの意識が高まっているのを感じます。
+                </p>
+              </article>
+            </div>
+
+            <div class="voice-controls" aria-label="お客様の声の操作">
+              <button class="voice-button voice-button-prev" type="button" aria-label="前のお客様の声を見る">
+                <span aria-hidden="true">←</span>
+              </button>
+              <p class="voice-counter" aria-live="off">
+                <span class="voice-counter-current">01</span>
+                <span>/</span>
+                <span class="voice-counter-total">04</span>
+              </p>
+              <button class="voice-button voice-button-next" type="button" aria-label="次のお客様の声を見る">
+                <span aria-hidden="true">→</span>
+              </button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section-blue" id="price">
+        <div class="container price-layout">
+          <div class="price-copy reveal">
+            <p class="section-label section-label-light">FEE</p>
+            <h2 class="section-title-jp section-title-jp-light">
+              <span>アカデミー個人レッスン</span>
+              <strong>料金</strong>
+            </h2>
+            <p>
+              料金はすべて1回45分・税込です。
+              学年と受講枠に応じた料金を、わかりやすくご案内しております。
+            </p>
+            <div class="price-message">
+              <strong>講師を指名したい方は「指名枠」、現役選手による指導をご希望の方は「社会人現役選手枠」からお選びいただけます。</strong>
+              <p>ご不明な点がございましたら、お申込み前のご相談も承っております。</p>
+            </div>
+          </div>
+
+          <div class="price-board-group">
+            <div class="price-board reveal">
+              <div class="price-board-header">
+                <span class="card-tag">DESIGNATED</span>
+                <h3 class="price-board-title">指名枠</h3>
+                <p class="price-board-note">ご希望の講師を指名して受講いただけるレッスン枠です。</p>
+              </div>
+              <article class="price-row">
+                <div>
+                  <span class="card-tag">ELEMENTARY</span>
+                  <h3>小学生</h3>
+                </div>
+                <p>1回45分</p>
+                <strong>8,250円（税込）</strong>
+              </article>
+              <article class="price-row">
+                <div>
+                  <span class="card-tag">JUNIOR HIGH</span>
+                  <h3>中学生</h3>
+                </div>
+                <p>1回45分</p>
+                <strong>9,350円（税込）</strong>
+              </article>
+              <article class="price-row">
+                <div>
+                  <span class="card-tag">HIGH SCHOOL</span>
+                  <h3>高校生</h3>
+                </div>
+                <p>1回45分</p>
+                <strong>12,650円（税込）</strong>
+              </article>
+            </div>
+
+            <div class="price-board reveal">
+              <div class="price-board-header">
+                <span class="card-tag">ACTIVE PLAYER</span>
+                <h3 class="price-board-title">社会人現役選手枠</h3>
+                <p class="price-board-note">社会人野球部現役選手によるマンツーマン指導</p>
+              </div>
+              <article class="price-row">
+                <div>
+                  <span class="card-tag">ELEMENTARY</span>
+                  <h3>小学生</h3>
+                </div>
+                <p>1回45分</p>
+                <strong>6,600円（税込）</strong>
+              </article>
+              <article class="price-row">
+                <div>
+                  <span class="card-tag">JUNIOR HIGH</span>
+                  <h3>中学生</h3>
+                </div>
+                <p>1回45分</p>
+                <strong>7,700円（税込）</strong>
+              </article>
+              <article class="price-row">
+                <div>
+                  <span class="card-tag">HIGH SCHOOL</span>
+                  <h3>高校生</h3>
+                </div>
+                <p>1回45分</p>
+                <strong>11,000円（税込）</strong>
+              </article>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section-white" id="flow">
+        <div class="container">
+          <div class="section-heading reveal">
+            <p class="section-label">FLOW</p>
+            <h2 class="flow-heading-single-line">お申込みから受講までの流れ</h2>
+            <p class="flow-copy-single-line">初めての方にも安心してご利用いただけるよう、お申込みからレッスン開始までを4つのステップでご案内しています。</p>
+          </div>
+
+          <div class="flow-grid">
+            <article class="flow-card reveal">
+              <img class="step-icon" src="https://agekke-ssc.com/ssc/wp-content/themes/mytheme2/images/icon-01.png"
+                alt="STEP1">
+              <span>STEP 1</span>
+              <h3>フォームからお申込み</h3>
+              <p>必要事項をご入力のうえ、希望する枠や現在の課題、重点的に取り組みたい内容をお送りください。</p>
+            </article>
+            <article class="flow-card reveal">
+              <img class="step-icon" src="https://agekke-ssc.com/ssc/wp-content/themes/mytheme2/images/icon-02.png"
+                alt="STEP2">
+              <span>STEP 2</span>
+              <h3>内容をヒアリング</h3>
+              <p>担当よりご連絡し、目標やお悩み、受講希望内容について丁寧にヒアリングさせていただきます。</p>
+            </article>
+            <article class="flow-card reveal">
+              <img class="step-icon" src="https://agekke-ssc.com/ssc/wp-content/themes/mytheme2/images/icon-03.png"
+                alt="STEP3">
+              <span>STEP 3</span>
+              <h3>日程・講師を調整</h3>
+              <p>ご希望の枠や講師、空き状況を確認しながら、受講日程を調整いたします。</p>
+            </article>
+            <article class="flow-card reveal">
+              <img class="step-icon" src="https://agekke-ssc.com/ssc/wp-content/themes/mytheme2/images/icon-04.png"
+                alt="STEP4">
+              <span>STEP 4</span>
+              <h3>レッスン開始</h3>
+              <p>ヒアリング内容をもとに、45分のマンツーマンレッスンをスタートし、上達に向けて取り組んでいきます。</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section-contact" id="contact">
+        <div class="container">
+          <div class="section-heading reveal">
+            <p class="section-label section-label-light">FORM</p>
+            <h2>お申込みフォーム</h2>
+            <p class="contact-heading-single-line">
+              ご希望の枠や重点的に取り組みたい内容をご入力のうえ、お申込みください。内容を確認のうえ、担当よりご連絡いたします。
+            </p>
+          </div>
+
+          <form class="entry-form reveal">
+            <div class="form-grid">
+              <label class="form-field">
+                <span>氏名*</span>
+                <input type="text" name="name" placeholder="例：山田 太郎">
+              </label>
+              <label class="form-field">
+                <span>氏名（ふりがな）*</span>
+                <input type="text" name="furigana" placeholder="例：やまだ たろう">
+              </label>
+              <label class="form-field">
+                <span>メールアドレス*</span>
+                <input type="email" name="email" placeholder="example@email.com">
+              </label>
+              <label class="form-field">
+                <span>学年*</span>
+                <select name="grade">
+                  <option>小学生</option>
+                  <option>中学生</option>
+                  <option>高校生</option>
+                </select>
+              </label>
+              <label class="form-field">
+                <span>希望枠*</span>
+                <select name="slot">
+                  <option>指名枠</option>
+                  <option>社会人現役選手枠</option>
+                </select>
+              </label>
+              <label class="form-field">
+                <span>指名講師（指名枠の方）</span>
+                <select name="coach">
+                  <option>希望なし</option>
+                  <option>川相</option>
+                  <option>古谷</option>
+                  <option>高野</option>
+                  <option>野口</option>
+                  <option>曽川</option>
+                  <option>大久保</option>
+                </select>
+              </label>
+              <label class="form-field">
+                <span>野球歴*</span>
+                <input type="text" name="experience" placeholder="例：野球歴5年">
+              </label>
+              <label class="form-field">
+                <span>希望の内容*</span>
+                <select name="lesson">
+                  <option>打撃</option>
+                  <option>投球</option>
+                  <option>守備</option>
+                  <option>走塁</option>
+                  <option>総合</option>
+                </select>
+              </label>
+              <label class="form-field">
+                <span>主なポジション</span>
+                <input type="text" name="position" placeholder="例：投手 / 内野手 / 外野手">
+              </label>
+              <label class="form-field">
+                <span>所属チーム・クラブ名</span>
+                <input type="text" name="team" placeholder="例：○○少年野球クラブ / ○○中学校野球部">
+              </label>
+              <label class="form-field form-field-wide">
+                <span>故障歴・気になる症状</span>
+                <textarea name="history" rows="4" placeholder="気になる症状や既往歴がございましたらご記入ください"></textarea>
+              </label>
+              <label class="form-field form-field-wide">
+                <span>ご相談内容・現在の課題*</span>
+                <textarea name="message" rows="5" placeholder="上達したいこと、現在の悩み、重点的に見てほしい内容などをご記入ください"></textarea>
+              </label>
+            </div>
+
+            <div class="form-footer">
+              <label class="checkbox-row">
+                <input type="checkbox" name="privacy">
+                <span>個人情報保護方針に同意する</span>
+              </label>
+              <button class="button button-primary button-light form-submit" type="button">送信する</button>
+            </div>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <div>
+          <strong>エイジェックスポーツ科学総合センター</strong>
+          <p>アカデミー個人レッスンのご案内</p>
+        </div>
+        <p>© <span id="current-year"></span> Agekke Sports Science Center</p>
+      </div>
+    </footer>
+  </div>
+
+  <script src="academy-personal.js"></script>
+</body>
+
+</html>

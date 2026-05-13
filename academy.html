@@ -1,0 +1,527 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>アカデミー | エイジェックスポーツ科学総合センター</title>
+  <meta name="description" content="エイジェックスポーツ科学総合センターのアカデミーページです。ベースボールアカデミーと健康アカデミーの概要、クラス、料金、申込情報をご案内します。" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Zen+Kaku+Gothic+New:wght@400;500;700;900&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="academy.css" />
+</head>
+
+<body class="academy-page">
+  <a class="skip-link" href="#main">本文へ移動</a>
+
+  <div class="mobile-cta" aria-label="モバイルCTA">
+    <a href="https://agekke-academy.hacomono.jp/" target="_blank" rel="noreferrer"
+      class="mobile-cta__item mobile-cta__item--primary">体験申込</a>
+    <a href="#baseball" class="mobile-cta__item">ベースボール</a>
+    <a href="#health" class="mobile-cta__item">健康</a>
+  </div>
+
+  <div class="floating-cta" aria-label="固定CTA">
+    <a href="https://agekke-academy.hacomono.jp/" target="_blank" rel="noreferrer"
+      class="floating-cta__button">アカデミー体験申込</a>
+  </div>
+
+  <header class="site-header" id="top">
+    <div class="container site-header__inner">
+      <a href="index.html" class="brand" aria-label="エイジェックスポーツ科学総合センター トップへ">
+        <span class="brand__mark">
+          <img src="assets/agekke-logo-mark.png" alt="エイジェックロゴ" />
+        </span>
+        <span class="brand__text">
+          <strong>エイジェックスポーツ科学総合センター</strong>
+          <small>AGEKKE SPORTS SCIENCE CENTER</small>
+        </span>
+      </a>
+
+      <nav class="desktop-nav" aria-label="グローバルナビゲーション">
+        <a href="index.html" class="desktop-nav__link">HOME</a>
+        <a href="index.html#access" class="desktop-nav__link">施設について</a>
+        <div class="desktop-nav__item">
+          <a href="index.html#services" class="desktop-nav__link desktop-nav__link--current"
+            aria-haspopup="true">サービスメニュー</a>
+          <div class="desktop-nav__dropdown" aria-label="サービス一覧">
+            <a href="index.html#plan-analysis">アローズラボ・ジム</a>
+            <a href="academy.html">アカデミー</a>
+            <a href="index.html#plan-measurement">パフォーマンス測定</a>
+            <a href="conditioning.html">コンディショニングサポート</a>
+            <a href="academy-personal.html">個人レッスン</a>
+            <a href="facility-rental.html">施設貸出</a>
+          </div>
+        </div>
+        <a href="index.html#news" class="desktop-nav__link">ニュース</a>
+        <a href="index.html#partners" class="desktop-nav__link">タイアップ</a>
+        <a href="index.html#contact" class="desktop-nav__link">お問合せ</a>
+      </nav>
+
+      <div class="header-actions">
+        <a href="tel:0282-25-8288" class="header-actions__tel">0282-25-8288</a>
+        <a href="https://agekke-ssc.com/contact/" target="_blank" rel="noreferrer"
+          class="button button--primary">体験予約</a>
+        <button class="menu-button" type="button" aria-expanded="false" aria-controls="mobile-nav" aria-label="メニューを開く">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <aside class="mobile-nav" id="mobile-nav" aria-hidden="true">
+    <div class="mobile-nav__panel">
+      <div class="mobile-nav__head">
+        <div>
+          <p class="mobile-nav__eyebrow">MENU</p>
+          <p class="mobile-nav__title">ご利用案内</p>
+        </div>
+        <button class="mobile-nav__close" type="button" aria-label="メニューを閉じる">閉じる</button>
+      </div>
+
+      <nav class="mobile-nav__links" aria-label="モバイルナビゲーション">
+        <a href="index.html">HOME</a>
+        <a href="index.html#access">施設について</a>
+        <a href="index.html#services">サービスメニュー</a>
+        <a href="index.html#plan-analysis">アローズラボ・ジム</a>
+        <a href="academy.html">アカデミー</a>
+        <a href="index.html#plan-measurement">パフォーマンス測定</a>
+        <a href="conditioning.html">コンディショニングサポート</a>
+        <a href="academy-personal.html">個人レッスン</a>
+        <a href="facility-rental.html">施設貸出</a>
+        <a href="index.html#news">ニュース</a>
+        <a href="index.html#partners">タイアップ</a>
+        <a href="index.html#contact">お問合せ</a>
+      </nav>
+
+      <div class="mobile-nav__cta">
+        <a href="https://agekke-ssc.com/contact/" target="_blank" rel="noreferrer"
+          class="button button--primary">体験予約</a>
+        <a href="tel:0282-25-8288" class="button button--ghost">電話で相談</a>
+      </div>
+    </div>
+  </aside>
+
+  <main id="main">
+    <section class="academy-hero">
+      <div class="container academy-hero__inner">
+        <p class="academy-hero__eyebrow">ACADEMY</p>
+        <h1>アカデミー</h1>
+      </div>
+    </section>
+
+    <section class="section academy-nav">
+      <div class="container">
+        <div class="academy-nav__links reveal">
+          <a href="#baseball">ベースボールアカデミー</a>
+          <a href="#health">健康アカデミー</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section academy-section" id="baseball">
+      <div class="container">
+        <div class="academy-feature reveal">
+          <div class="academy-feature__media">
+            <img src="images/1.jpg" alt="ベースボールアカデミー" />
+          </div>
+          <div class="academy-feature__body">
+            <p class="eyebrow">Baseball Academy</p>
+            <h2>ベースボールアカデミー</h2>
+            <p>
+              天候に左右されない室内練習場で、各年代にあわせた丁寧な指導を行います。講師は、現役の社会人野球選手や元プロ野球選手など、経験豊富な人材が担当。年2回の体力測定や定期的な栄養講習など、身体づくりから技術向上までマルチサポートができるアカデミーです。
+            </p>
+          </div>
+        </div>
+
+        <div class="academy-block reveal">
+          <div class="section-heading section-heading--left">
+            <p class="eyebrow">Overview</p>
+            <h3>アカデミー概要</h3>
+          </div>
+          <div class="academy-overview-grid">
+            <article class="academy-overview-item">
+              <p class="academy-overview-item__label">対象</p>
+              <p class="academy-overview-item__value">小学1年生～中学生</p>
+              <p class="academy-overview-item__note">各クラスやコースにより異なります</p>
+            </article>
+            <article class="academy-overview-item academy-overview-item--wide">
+              <p class="academy-overview-item__label">会場</p>
+              <p class="academy-overview-item__value">エイジェックスポーツ科学総合センター 室内練習場</p>
+            </article>
+            <article class="academy-overview-item">
+              <p class="academy-overview-item__label">開講日</p>
+              <p class="academy-overview-item__value">毎週 火・水・金</p>
+              <p class="academy-overview-item__note">各クラスやコースにより異なります</p>
+            </article>
+            <article class="academy-overview-item">
+              <p class="academy-overview-item__label">定員</p>
+              <p class="academy-overview-item__value">各クラス・コース 20名</p>
+            </article>
+            <article class="academy-overview-item">
+              <p class="academy-overview-item__label">入会金（税込）</p>
+              <p class="academy-overview-item__value">11,000円</p>
+              <p class="academy-overview-item__note">システム登録料・Tシャツ製作料を含む</p>
+            </article>
+            <article class="academy-overview-item">
+              <p class="academy-overview-item__label">年会費（税込）</p>
+              <p class="academy-overview-item__value">5,500円</p>
+              <p class="academy-overview-item__note">スポーツ保険料・施設使用料を含む</p>
+            </article>
+            <article class="academy-overview-item academy-overview-item--full">
+              <p class="academy-overview-item__label">持ち物</p>
+              <p class="academy-overview-item__value academy-overview-item__value--compact">
+                運動できる服装、グローブ、バット、運動靴、タオル、飲み物など</p>
+            </article>
+          </div>
+        </div>
+
+        <div class="academy-block reveal">
+          <div class="section-heading section-heading--left">
+            <p class="eyebrow">School</p>
+            <h3>栃木校・小山校について</h3>
+          </div>
+          <div class="academy-campus-grid">
+            <article class="academy-campus-card">
+              <div class="academy-campus-card__head">
+                <p class="academy-campus-card__label">TOCHIGI SCHOOL</p>
+                <h4>栃木校</h4>
+              </div>
+              <p class="academy-campus-card__text">
+                エイジェックスポーツ科学総合センターを拠点に、軟式野球クラスと硬式野球クラスを開講しています。基礎から実戦まで、学年に応じて段階的に取り組める構成です。</p>
+              <ul class="academy-campus-card__list">
+                <li>軟式 低学年: 火 17:00-18:00 / 水 17:30-18:30</li>
+                <li>軟式 高学年: 火 18:00-19:00 / 水 18:30-19:30</li>
+                <li>軟式 中学生: 火 19:00-20:30</li>
+                <li>硬式 高学年: 金 18:00-19:00</li>
+                <li>硬式 中学生: 金 19:00-20:30</li>
+              </ul>
+            </article>
+
+            <article class="academy-campus-card">
+              <div class="academy-campus-card__head">
+                <p class="academy-campus-card__label">OYAMA SCHOOL</p>
+                <div class="academy-campus-card__topline">
+                  <h4>小山校</h4>
+                  <p class="academy-campus-card__address">小山ベースボールビレッジ<br />〒323-0158 栃木県小山市梁67</p>
+                </div>
+              </div>
+              <p class="academy-campus-card__text">
+                拠点は小山ベースボールビレッジです。平日夕方に通いやすいスケジュールで、低学年から中学生まで継続して学べるクラスを用意しています。複数曜日から参加しやすいのが特長です。</p>
+              <ul class="academy-campus-card__list">
+                <li>低学年: 水・木・金 17:15-18:15</li>
+                <li>高学年: 水・木・金 18:25-19:25</li>
+                <li>中学生: 水・木・金 19:35-20:50</li>
+              </ul>
+            </article>
+          </div>
+        </div>
+
+        <div class="academy-block reveal">
+          <div class="section-heading section-heading--left">
+            <p class="eyebrow">Class</p>
+            <h3>クラスについて</h3>
+          </div>
+
+          <div class="academy-table-wrap">
+            <table class="academy-class-table">
+              <thead>
+                <tr>
+                  <th colspan="4">軟式野球クラス</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <th>低学年コース</th>
+                  <td>キャッチングやスローイング、バッティングなど基本的な野球動作の取得や野球用語・ルールの理解を目指します。</td>
+                  <td>小学1～3年生</td>
+                  <td>火曜17:00～18:00、水曜17:30～18:30 / 14,300円</td>
+                </tr>
+                <tr>
+                  <th>高学年コース</th>
+                  <td>基本的な野球動作の強化に加え、ポジショニングや走塁などより実戦的なスキルを身につけます。</td>
+                  <td>小学4～6年生</td>
+                  <td>火曜18:00～19:00、水曜18:30～19:30 / 16,500円</td>
+                </tr>
+                <tr>
+                  <th>中学生コース</th>
+                  <td>高校野球に向けて、より高度で精度の高いスキル（投打・走攻守）の取得や身体づくりをサポートします。</td>
+                  <td>中学生</td>
+                  <td>火曜19:00～20:30、水曜19:30～21:00 / 19,800円</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <div class="academy-table-wrap">
+            <table class="academy-class-table">
+              <thead>
+                <tr>
+                  <th colspan="4">硬式野球クラス</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <th>高学年コース</th>
+                  <td>基本的な野球動作の強化に加え、ポジショニングや走塁などより実戦的なスキルを身につけます。</td>
+                  <td>小学4～6年生</td>
+                  <td>金曜18:00～19:00 / 16,500円</td>
+                </tr>
+                <tr>
+                  <th>中学生コース</th>
+                  <td>高校野球に向けて、より高度で精度の高いスキル（投打・走攻守）の取得や身体づくりをサポートします。</td>
+                  <td>中学生</td>
+                  <td>金曜19:00～20:30 / 19,800円</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section academy-section academy-section--alt" id="health">
+      <div class="container">
+        <div class="academy-feature reveal">
+          <div class="academy-feature__media">
+            <img src="images/dance-studio.jpg" alt="健康アカデミー" />
+          </div>
+          <div class="academy-feature__body">
+            <p class="eyebrow">Health Academy</p>
+            <h2>健康アカデミー</h2>
+            <p>
+              ボディメイクをしたい大人の女性や、健康寿命を延ばしたいシニア世代を対象に、ヨガやピラティスを中心としたプログラムをご用意しております。また本格的な体力測定・解析や経験豊富なスタッフによる指導など、最先端スポーツ複合施設の施設設備を最大限活用したアカデミーです。
+            </p>
+          </div>
+        </div>
+
+        <div class="academy-block reveal">
+          <div class="section-heading section-heading--left">
+            <p class="eyebrow">Overview</p>
+            <h3>健康アカデミー概要</h3>
+          </div>
+          <div class="academy-table-wrap">
+            <table class="academy-table">
+              <tbody>
+                <tr>
+                  <th>対象</th>
+                  <td>18歳以上の女性（美ボディクラス）、60歳以上（ヘルスケアクラス）</td>
+                  <th>会場</th>
+                  <td>エイジェックスポーツ科学総合センター スタジオ</td>
+                </tr>
+                <tr>
+                  <th>開講日</th>
+                  <td>毎週火・水・金曜日</td>
+                  <th>入会金（税込）</th>
+                  <td>11,000円</td>
+                </tr>
+                <tr>
+                  <th>年会費（税込）</th>
+                  <td>5,500円</td>
+                  <th>月会費（税込）</th>
+                  <td>美ボディクラス 8,800円 / ヘルスケアクラス 8,800円</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <div class="academy-block reveal">
+          <div class="section-heading section-heading--left">
+            <p class="eyebrow">Schedule</p>
+            <h3>クラス別スケジュール</h3>
+          </div>
+          <div class="academy-health-grid">
+            <article class="academy-health-card">
+              <div class="academy-health-card__head">
+                <p class="academy-health-card__eyebrow">BEAUTY BODY</p>
+                <h4>美ボディクラス</h4>
+                <p class="academy-health-card__meta">対象: 18歳以上の女性 / 月会費: 8,800円</p>
+              </div>
+              <div class="academy-table-wrap">
+                <table class="academy-schedule-table">
+                  <thead>
+                    <tr>
+                      <th>曜日</th>
+                      <th>時間</th>
+                      <th>レッスン</th>
+                      <th>講師</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    <tr>
+                      <td>火曜日</td>
+                      <td>15:00-15:50</td>
+                      <td>ピラティス</td>
+                      <td>日舞里先生</td>
+                    </tr>
+                    <tr>
+                      <td>水曜日</td>
+                      <td>10:00-10:50</td>
+                      <td>健康トレーニング</td>
+                      <td>木下瑞基</td>
+                    </tr>
+                    <tr>
+                      <td>金曜日</td>
+                      <td>9:30-10:20</td>
+                      <td>ヨガ</td>
+                      <td>Hiromi先生</td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+            </article>
+
+            <article class="academy-health-card">
+              <div class="academy-health-card__head">
+                <p class="academy-health-card__eyebrow">HEALTH CARE</p>
+                <h4>ヘルスケアクラス</h4>
+                <p class="academy-health-card__meta">対象: 60歳以上 / 月会費: 8,800円</p>
+              </div>
+              <div class="academy-table-wrap">
+                <table class="academy-schedule-table">
+                  <thead>
+                    <tr>
+                      <th>曜日</th>
+                      <th>時間</th>
+                      <th>レッスン</th>
+                      <th>講師</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    <tr>
+                      <td>火曜日</td>
+                      <td>14:00-14:50</td>
+                      <td>シナプスエクササイズ</td>
+                      <td>日舞里先生</td>
+                    </tr>
+                    <tr>
+                      <td>水曜日</td>
+                      <td>14:00-14:50</td>
+                      <td>骨盤体操</td>
+                      <td>日舞里先生</td>
+                    </tr>
+                    <tr>
+                      <td>水曜日</td>
+                      <td>14:00-14:50</td>
+                      <td>健康トレーニング</td>
+                      <td>木下瑞基</td>
+                    </tr>
+                    <tr>
+                      <td>金曜日</td>
+                      <td>10:45-11:35</td>
+                      <td>ヨガ</td>
+                      <td>Hiromi先生</td>
+                    </tr>
+                    <tr>
+                      <td>金曜日</td>
+                      <td>14:00-14:50</td>
+                      <td>ストレッチ</td>
+                      <td>日舞里先生</td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+            </article>
+          </div>
+          <p class="academy-note">※予告なく変更する場合がございますので予めご了承ください。最新のスケジュールは会員サイトにてご確認ください。</p>
+        </div>
+
+        <div class="academy-block reveal">
+          <div class="section-heading section-heading--left">
+            <p class="eyebrow">Class Overview</p>
+            <h3>クラスについて</h3>
+          </div>
+          <div class="academy-health-grid academy-health-grid--summary">
+            <article class="academy-health-card academy-health-card--summary">
+              <div class="academy-health-card__head">
+                <p class="academy-health-card__eyebrow">BEAUTY BODY</p>
+                <h4>美ボディクラス</h4>
+                <p class="academy-health-card__meta">18歳以上の女性</p>
+              </div>
+              <ul class="academy-health-card__summary-list">
+                <li>月会費: 8,800円（税込）</li>
+                <li>入会金: 11,000円（税込）</li>
+                <li>年会費: 5,500円（税込）</li>
+              </ul>
+            </article>
+
+            <article class="academy-health-card academy-health-card--summary">
+              <div class="academy-health-card__head">
+                <p class="academy-health-card__eyebrow">HEALTH CARE</p>
+                <h4>ヘルスケアクラス</h4>
+                <p class="academy-health-card__meta">60歳以上の方</p>
+              </div>
+              <ul class="academy-health-card__summary-list">
+                <li>月会費: 8,800円（税込）</li>
+                <li>入会金: 11,000円（税込）</li>
+                <li>年会費: 5,500円（税込）</li>
+              </ul>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section academy-flow" id="flow">
+      <div class="container">
+        <div class="section-heading section-heading--left reveal">
+          <p class="eyebrow">Flow</p>
+          <h2>アカデミー体験申込の流れ</h2>
+        </div>
+
+        <ol class="academy-flow__list">
+          <li class="reveal">アカデミー規約を確認し、同意する</li>
+          <li class="reveal">当ページ下部「アカデミー体験申込」ボタンから会員サイトに移行し、新規登録（またはログイン）する</li>
+          <li class="reveal">会員サイト内「予約」ページにて「希望するアカデミー」を選択</li>
+          <li class="reveal">体験したい日時・レッスンを選択し、「体験する」へ進む</li>
+          <li class="reveal">内容を確認し、「上記内容で予約する」へ進むと予約完了（即時予約）</li>
+          <li class="reveal">予約日時にご来店ください</li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="section academy-contact" id="contact">
+      <div class="container">
+        <div class="academy-contact__box reveal">
+          <div>
+            <p class="eyebrow">Application</p>
+            <h2>アカデミー体験申込</h2>
+            <p>クラスやレッスンの詳細をご確認のうえ、会員サイトからお申込ください。ご不明点はお問い合わせフォームからご相談いただけます。</p>
+          </div>
+          <div class="academy-contact__actions">
+            <a href="https://agekke-academy.hacomono.jp/" target="_blank" rel="noreferrer"
+              class="button button--primary">アカデミー体験申込</a>
+            <a href="https://agekke-ssc.com/contact/" target="_blank" rel="noreferrer"
+              class="button button--ghost">お問い合わせ</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container site-footer__inner">
+      <div>
+        <p class="site-footer__brand">エイジェックスポーツ科学総合センター</p>
+        <p>〒328-0042 栃木県栃木市沼和田町21-3</p>
+      </div>
+      <div class="site-footer__links">
+        <a href="#baseball">BASEBALL</a>
+        <a href="#health">HEALTH</a>
+        <a href="#flow">FLOW</a>
+        <a href="#contact">CONTACT</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+
+</html>

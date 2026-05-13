@@ -1,0 +1,260 @@
+﻿<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sports Science Center Events</title>
+    <link rel="stylesheet" href="style.css">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@400;600;700;800&family=Outfit:wght@300;400;500;600;700&family=Noto+Sans+JP:wght@300;400;500;700&family=DM+Mono:wght@400;500&display=swap"
+        rel="stylesheet">
+    <link href='https://cdn.jsdelivr.net/npm/fullcalendar@6.1.15/index.global.min.css' rel='stylesheet' />
+</head>
+
+<body>
+    <header class="glass-header">
+        <div class="logo">スポーツ科学総合センター<span>Events</span></div>
+        <nav>
+            <a href="#" id="nav-home" class="active">ホーム</a>
+            <a href="#" id="nav-calendar">カレンダー</a>
+            <a href="#" id="nav-report-form">実施報告</a>
+            <a href="help.html">ヘルプ</a>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Home View (Card Grid) -->
+        <div id="view-home" class="view-section">
+            <section class="hero">
+                <h1>社内イベント管理</h1>
+                <p>イベント・研修の一覧です。</p>
+                <div class="hero-actions">
+                    <button class="primary-btn"
+                        onclick="document.getElementById('nav-calendar').click()">スケジュールを確認</button>
+                    <a class="secondary-btn"
+                        href="https://forms.cloud.microsoft/Pages/ResponsePage.aspx?id=eACP1I6cuUisbBhcL4VwOpdznCy2Zp9FjpyHcw3ZV5dUNU5CUlNHV0Y4UEJFTFNJM0o5NDhOMTM3TS4u"
+                        target="_blank">イベントを申請する</a>
+                </div>
+            </section>
+
+            <section class="event-list" id="event-grid">
+                <!-- Cards will be populated dynamically via JS -->
+            </section>
+        </div>
+
+        <!-- Calendar View -->
+        <div id="view-calendar" class="view-section" style="display: none;">
+            <div class="fc-jump-bar" id="fc-jump-bar">
+                <span class="fc-jump-label">日付を指定</span>
+                <input type="date" id="fc-jump-date">
+                <button class="fc-jump-btn" onclick="jumpToDate()">移動</button>
+            </div>
+            <div id="fc-wrapper">
+                <div id="fullcalendar"></div>
+            </div>
+
+            <!-- 場所/週ビュー -->
+            <div id="location-week-view" style="display:none;">
+                <div class="loc-view-nav">
+                    <button class="icon-btn" id="loc-week-prev">← 前週</button>
+                    <span id="loc-week-label"></span>
+                    <button class="icon-btn" id="loc-week-next">次週 →</button>
+                    <button class="fc-jump-btn" onclick="backToCalendar()">← 通常表示</button>
+                </div>
+                <div class="loc-week-scroll">
+                    <div id="location-week-grid"></div>
+                </div>
+            </div>
+
+            <!-- 場所/日ビュー -->
+            <div id="location-day-view" style="display:none;">
+                <div class="loc-view-nav">
+                    <button class="icon-btn" id="loc-day-prev">← 前日</button>
+                    <span id="loc-day-label"></span>
+                    <button class="icon-btn" id="loc-day-next">次日 →</button>
+                    <button class="fc-jump-btn" onclick="backToCalendar()">← 通常表示</button>
+                </div>
+                <div class="day-allday-section" id="loc-day-allday-section" style="display:none;">
+                    <div class="day-allday-label">終日</div>
+                    <div class="day-allday-events" id="loc-day-allday-events"></div>
+                </div>
+                <div class="loc-day-timeline" id="loc-day-timeline"></div>
+            </div>
+        </div>
+        <!-- Report Form View -->
+        <div id="view-report-form" class="view-section" style="display: none;">
+            <section class="report-form-section">
+                <h2>実施報告フォーム</h2>
+                <p class="report-form-desc">
+                    イベント実施後に実績情報を報告してください。送信された報告は管理者の承認後にHPに反映されます。<br>
+                    <span style="color: var(--accent-red); font-weight: 500;">※実施報告の送信にはFirebaseの接続が必要になります。初回の報告時は管理者から設定を共有してもらってください。</span>
+                </p>
+
+                <!-- 参考例（折りたたみ） -->
+                <div class="rf-example-panel">
+                    <div class="rf-example-header"
+                        onclick="this.nextElementSibling.style.display = this.nextElementSibling.style.display === 'none' ? 'block' : 'none'; this.querySelector('.rf-example-toggle').textContent = this.nextElementSibling.style.display === 'none' ? '▼ 開く' : '▲ 閉じる';">
+                        <span>📄 記事の参考例を見る</span>
+                        <span class="rf-example-toggle">▼ 開く</span>
+                    </div>
+                    <div class="rf-example-body" style="display:none;">
+                        <div class="rf-example-article">
+                            <h3 class="rf-ex-title">3/30(月),31(火)インフィールド・クリニック2026春</h3>
+                            <p class="rf-ex-intro">当施設を利用するイベントとして、下記が開催されました。</p>
+                            <table class="rf-ex-table">
+                                <tr>
+                                    <th>イベント名</th>
+                                    <td>インフィールド・クリニック2026春</td>
+                                </tr>
+                                <tr>
+                                    <th>日程</th>
+                                    <td>2026年3月30日（月）、31日（火）</td>
+                                </tr>
+                                <tr>
+                                    <th>主催</th>
+                                    <td>Ulunoa base 武拓人 × SKILLED.C 緑川大陸</td>
+                                </tr>
+                                <tr>
+                                    <th>協力</th>
+                                    <td>エイジェックスポーツ科学総合センター</td>
+                                </tr>
+                                <tr>
+                                    <th>対象</th>
+                                    <td>小学5・6年生、中学生</td>
+                                </tr>
+                                <tr>
+                                    <th>内容</th>
+                                    <td>
+                                        捕手・内野手に特化した守備指導、スローイング指導、連携プレー指導、アローズラボでのフィジカル測定・測定結果をもとにしたフィードバック、栄養に関する説明　等
+                                    </td>
+                                </tr>
+                            </table>
+                            <div class="rf-ex-body">
+                                <p>2日間のプログラムにて、捕手・内野手に必要な守備技術やスローイング、連携プレーなど、実戦を想定した指導が行われました。</p>
+                                <p>あわせて、アローズラボ栃木店にて参加者一人ひとりのフィジカル測定を実施し、測定結果から自身の特長や課題を確認しながら、今後の競技力向上に向けた学びを深めました。</p>
+                                <p>また食事面では、当施設に在籍する管理栄養士監修のアスリート弁当の提供および栄養に関する説明も行われ、競技力向上に必要な身体づくりについて学ぶ内容も組み込まれました。
+                                </p>
+                                <p>今回のイベントは当施設も全面協力し、天候に左右されない室内練習場の提供やその他設備・スタッフなどをフル活用いただきました。参加者が競技に取り組みやすい環境を整えるとともに、測定およびフィードバックを通じて、技術指導とあわせた学びの場づくりを支援しました。
+                                </p>
+                                <p class="rf-ex-closing">
+                                    単に場所をご利用いただくだけでなく、主催者が希望する内容に合わせて様々なご支援が可能ですので、ぜひお気軽にお問い合わせフォームよりご連絡ください。</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Firebase設定（折りたたみ） -->
+                <div class="rf-firebase-panel" id="rf-firebase-panel">
+                    <div class="rf-firebase-header" onclick="toggleReportFirebaseSettings()">
+                        <span>Firebase 接続設定</span>
+                        <span id="rf-firebase-badge" class="rf-badge rf-badge-disconnected">未接続</span>
+                        <span id="rf-firebase-toggle">▼</span>
+                    </div>
+                    <div id="rf-firebase-body" style="display:none;">
+                        <p class="rf-firebase-desc">実施報告の送信にはFirebase接続が必要です。管理者から提供された設定を貼り付けてください。</p>
+                        <div class="report-form-group">
+                            <label>Firebase設定（firebaseConfig をそのまま貼り付け）</label>
+                            <textarea id="rf-firebase-config" rows="7"
+                                placeholder="const firebaseConfig = {&#10;  apiKey: &quot;AIzaSy...&quot;,&#10;  databaseURL: &quot;https://...&quot;,&#10;  ...&#10;};"></textarea>
+                        </div>
+                        <button class="primary-btn" onclick="connectReportFirebase()">接続する</button>
+                    </div>
+                </div>
+
+                <!-- 報告フォーム本体 -->
+                <div id="rf-form-body" class="rf-form-body">
+
+                    <div class="report-form-group">
+                        <label>登録済みイベントから選択（任意）</label>
+                        <select id="rf-event-select" onchange="onReportEventSelect()">
+                            <option value="">-- 選択すると下の項目が自動入力されます --</option>
+                        </select>
+                    </div>
+
+                    <div class="report-form-group">
+                        <label>イベント名 <span class="rf-required">※必須</span></label>
+                        <input type="text" id="rf-event-title" placeholder="例: 第1回チーム研修">
+                    </div>
+
+                    <div class="report-form-group">
+                        <label>日程 <span class="rf-required">※必須</span></label>
+                        <input type="text" id="rf-event-date-text" placeholder="例: 2026年3月30日(月)">
+                    </div>
+
+                    <div class="report-form-group">
+                        <label>主催 <span class="rf-required">※必須</span></label>
+                        <input type="text" id="rf-organizer" placeholder="例: エイジェックスポーツ科学総合センター">
+                    </div>
+
+                    <div class="report-form-group">
+                        <label>協力（任意）</label>
+                        <input type="text" id="rf-supporter" placeholder="例: エイジェックスポーツ科学総合センター">
+                    </div>
+
+                    <div class="report-form-group">
+                        <label>対象（任意）</label>
+                        <input type="text" id="rf-target" placeholder="例: 小学5・6年生、中学生">
+                    </div>
+
+                    <div class="report-form-group">
+                        <label>内容（任意）<span class="rf-field-hint">各行が箇条書きになります</span></label>
+                        <div id="rf-contents-list"></div>
+                        <button type="button" class="secondary-btn rf-add-row-btn" onclick="addContentRow()">＋
+                            内容を追加</button>
+                    </div>
+
+                    <div class="report-form-group">
+                        <label>本文（任意）<span class="rf-field-hint">段落ごとに追加してください</span></label>
+                        <div id="rf-paragraphs-list"></div>
+                        <button type="button" class="secondary-btn rf-add-row-btn" onclick="addParagraphRow()">＋
+                            段落を追加</button>
+                    </div>
+
+                    <div class="report-form-group">
+                        <label>写真</label>
+                        <span class="rf-field-hint">スマホやPCの写真を直接アップロードできます。URLを貼り付けることも可能です。</span>
+                        <div id="rf-photos-list"></div>
+                        <div class="rf-photo-actions">
+                            <label class="secondary-btn rf-add-row-btn rf-upload-btn">
+                                📷 写真をアップロード
+                                <input type="file" id="rf-photo-file" accept="image/*" multiple
+                                    onchange="handleReportPhotoFiles(this)" style="display:none;">
+                            </label>
+                            <button type="button" class="secondary-btn rf-add-row-btn" onclick="addReportPhotoRow()">＋
+                                URLを追加</button>
+                        </div>
+                        <div id="rf-photo-uploading" class="rf-upload-status" style="display:none;">写真を処理中…</div>
+                    </div>
+
+                    <div class="report-form-group">
+                        <label>報告者名 <span class="rf-required">※必須</span></label>
+                        <input type="text" id="rf-reporter-name" placeholder="例: 山田 太郎">
+                    </div>
+
+                    <div class="report-form-actions">
+                        <button class="primary-btn" onclick="submitReport()">送信する</button>
+                    </div>
+
+                    <div id="rf-submit-message" class="rf-submit-message" style="display:none;"></div>
+                </div>
+            </section>
+        </div>
+
+    </main>
+
+    <!-- ========== 詳細モーダル ========== -->
+    <div id="detail-overlay" class="detail-overlay" style="display:none;">
+        <div class="detail-modal">
+            <button class="detail-close" onclick="closeDetail()">✕</button>
+            <div id="detail-content"></div>
+        </div>
+    </div>
+
+    <script src="https://www.gstatic.com/firebasejs/10.7.1/firebase-app-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/10.7.1/firebase-database-compat.js"></script>
+    <script src='https://cdn.jsdelivr.net/npm/fullcalendar@6.1.15/index.global.min.js'></script>
+    <script src="app.js"></script>
+</body>
+
+</html>
